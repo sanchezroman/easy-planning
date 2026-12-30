@@ -1,0 +1,321 @@
+{
+  "topic": "Functions and Relations",
+  "contentStandard": "The learner demonstrates understanding of key concepts of functions.",
+  "performanceStandard": "The learner is able to accurately construct mathematical models to represent real-life situations using functions.",
+  "learningCompetency": "Represent real-life situations using functions, including piecewise functions.",
+  "keyTerms": ["function", "relation", "domain", "range", "piecewise function"],
+  "objectives": [
+    {
+      "domain": "K",
+      "text": "Distinguish a function from a mere relation using the definition and the vertical line test."
+    },
+    {
+      "domain": "S",
+      "text": "Represent a real-life situation such as a fare table as a function and state its domain and range."
+    },
+    {
+      "domain": "A",
+      "text": "Check whether a rule gives one output before calling it a function."
+    }
+  ],
+  "materials": ["Chalk", "Manila paper", "Markers", "Printed fare and load allowance tables", "Rulers", "Individual activity sheets"],
+  "indicators": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "rows": [
+    {
+      "part": "Preliminary Activities",
+      "teacher": [
+        {"kind": "action", "text": "Writes the date, Nov. 22, 2026, and the topic on the board."},
+        {"kind": "speech", "text": "Good morning, STEM-A. Settle in and keep your activity sheet clear for the tables and ordered pairs."},
+        {"kind": "action", "text": "Checks that the aisle is clear and places printed tables at the front desk."}
+      ],
+      "student": [
+        {"kind": "action", "text": "Greet Ma'am, take out writing materials, and clear the aisle."}
+      ],
+      "annotations": [
+        {"indicatorNumber": 5, "body": "Ma'am checks the aisle and keeps the printed tables at the front desk before beginning."}
+      ]
+    },
+    {
+      "part": "Elicit",
+      "teacher": [
+        {"kind": "speech", "text": "Ano ang tawag sa set sang ordered pairs nga nagapakita sang koneksyon sang inputs kag outputs?"},
+        {"kind": "speech", "text": "Sakto."}
+      ],
+      "student": [
+        {"kind": "speech", "text": "Relation ina, Ma'am. May koneksyon ang input kag output."}
+      ],
+      "annotations": [
+        {"indicatorNumber": 4, "body": "Ma'am asks for the meaning of relation in Hiligaynon, then confirms the learner's answer."}
+      ]
+    },
+    {
+      "part": "Engage",
+      "teacher": [
+        {"kind": "action", "text": "Holds up the printed table showing jeepney fare totals of ₱0, ₱13, ₱26, and ₱39 for 0, 1, 2, and 3 trips, alongside a ₱50 load allowance with balances of ₱50, ₱37, ₱24, and ₱11."},
+        {"kind": "speech", "text": "Look at these two tables. What changes as the trip count or day count increases?"},
+        {"kind": "speech", "text": "Thank you for checking the figures."}
+      ],
+      "student": [
+        {"kind": "speech", "text": "The fare goes up."},
+        {"kind": "speech", "text": "Ang fare table, Ma'am, nagasaka kay kada biyahe may dugang nga ₱13."}
+      ],
+      "annotations": [
+        {"indicatorNumber": 2, "body": "Learners read the printed fare totals and load balances before describing how the values change."}
+      ]
+    },
+    {
+      "part": "Explore",
+      "teacher": [
+        {"kind": "action", "text": "Hands out the same fare and load allowance tables on manila paper to the four groups."},
+        {"kind": "speech", "text": "Use the figures on the table to complete your group's task and show your reasoning on the paper."},
+        {"kind": "speech", "text": "Work in groups of 10. Make sure everyone gets a turn, and keep your group's answer visible."},
+        {"kind": "speech", "text": "You have 12 minutes."},
+        {"kind": "action", "text": "Circulates among the groups, checks each group's table or working, and gives a quiet prompt when a step is missing."}
+      ],
+      "student": [
+        {"kind": "action", "text": "Move into four groups, read the assigned task, and record the group's work on manila paper."},
+        {"kind": "speech", "text": "We used the input values in order. Because each input has one listed output, the table can represent a function."}
+      ],
+      "annotations": [
+        {"indicatorNumber": 3, "body": "Groups use the printed values to check outputs, plot ordered pairs, or inspect a worked claim."},
+        {"indicatorNumber": 6, "body": "Ma'am asks each group to include every member and circulates while groups work."}
+      ]
+    },
+    {
+      "part": "Explain",
+      "teacher": [
+        {"kind": "speech", "text": "Let us hear from Group 1, then Groups 2, 3, and 4. Group 4, report your error check and ask the class one question about it."},
+        {"kind": "speech", "text": "Tama."},
+        {"kind": "speech", "text": "The outputs decrease, but does that alone make the load allowance relation fail to be a function?"},
+        {"kind": "speech", "text": "How do the fare increase, the price decrease, the number-line plot, and the error check together help us decide whether each relation is a function?"},
+        {"kind": "action", "text": "Writes the four findings on the board, marks the input and output sets, and draws a vertical line through a plotted point set."},
+        {"kind": "speech", "text": "A function is a relation in which each input has exactly one output. Its domain is the set of inputs and its range is the set of outputs. As STEM learners preparing for college, check the input-output pairing carefully and share your reasoning respectfully."}
+      ],
+      "student": [
+        {"kind": "speech", "text": "Group 1: ₱39."},
+        {"kind": "speech", "text": "Group 2: The balance falls to ₱11 because ₱13 is used on each of the 3 days."},
+        {"kind": "speech", "text": "Group 3: 0, 13, 26, 39."},
+        {"kind": "speech", "text": "Group 4: The worked claim says the relation is not a function because the balance decreases. Class, is that the error?"},
+        {"kind": "speech", "text": "No. A decrease is still one output for each input, so the relation can still be a function. The fare table also has one total fare for each trip count."}
+      ],
+      "annotations": [
+        {"indicatorNumber": 1, "body": "Ma'am connects the four groups' mathematical findings to function definitions and the vertical line test."},
+        {"indicatorNumber": 9, "body": "Ma'am confirms Group 1's result, responds to Group 4's error check, and records the findings for comparison."}
+      ]
+    },
+    {
+      "part": "Elaborate",
+      "teacher": [
+        {"kind": "speech", "text": "Kon ang trip count amo ang input, ano ang domain kag range sang fare table, kag ano ang rule nga nagahatag sang total fare?"},
+        {"kind": "speech", "text": "Work it out on your own first, then compare your domain, range, and rule with your seatmate."},
+        {"kind": "speech", "text": "Thank you. Who can share a reason for the rule they wrote?"}
+      ],
+      "student": [
+        {"kind": "answer", "text": "Domain: {0, 1, 2, 3}. Range: {₱0, ₱13, ₱26, ₱39}. The rule is f(x) = 13x because each trip adds ₱13."},
+        {"kind": "speech", "text": "Ang domain amo ang trip counts, kag ang range amo ang fare totals."}
+      ],
+      "annotations": [
+        {"indicatorNumber": 7, "body": "Each learner writes a domain, range, and rule before checking the work with a seatmate."}
+      ]
+    },
+    {
+      "part": "Evaluate",
+      "teacher": [
+        {"kind": "speech", "text": "Answer all 5 items on your own activity sheet. Choose one answer for each item and show working where needed."},
+        {"kind": "action", "text": "Keeps the room quiet while learners complete the five items individually."}
+      ],
+      "student": [
+        {"kind": "action", "text": "Work silently and mark one answer for each item."},
+        {"kind": "answer", "text": "Write answers and any required working on the activity sheet."}
+      ],
+      "annotations": [
+        {"indicatorNumber": 2, "body": "Learners independently identify functions, state domains and ranges, and write a piecewise rule."}
+      ]
+    },
+    {
+      "part": "Extend",
+      "teacher": [
+        {"kind": "speech", "text": "For homework, write a piecewise function for a fare rule that charges ₱13 for the first 2 trips and ₱11 for each additional trip, and state the domain you use."},
+        {"kind": "speech", "text": "Ano nga input ang pilion mo, kag ngaa?"}
+      ],
+      "student": [
+        {"kind": "speech", "text": "I will use the number of trips as the input because it determines the total fare. I will state which trip counts belong in each part of my rule."}
+      ],
+      "annotations": [
+        {"indicatorNumber": 8, "body": "Learners extend the fare-table work by writing a piecewise function and identifying its input set."}
+      ]
+    }
+  ],
+  "motherTongue": [
+    {"text": "Ano ang tawag sa set sang ordered pairs nga nagapakita sang koneksyon sang inputs kag outputs?", "gloss": "What do we call a set of ordered pairs that shows the connection between inputs and outputs?", "role": "prompt"},
+    {"text": "Relation ina, Ma'am. May koneksyon ang input kag output.", "gloss": "That is a relation, Ma'am. There is a connection between the input and output.", "role": "answer"},
+    {"text": "Ano nga input ang pilion mo, kag ngaa?", "gloss": "What input will you choose, and why?", "role": "prompt"}
+  ],
+  "ipConnection": {
+    "text": "STEM-A, the careful input-output checking you used here will help when you meet functions in your college mathematics work.",
+    "sourceRef": "Teacher's contextualization note"
+  },
+  "feedback": [
+    {"text": "Tama.", "row": "Explain"},
+    {"text": "Which input has more than one output in your table?", "row": "Explore"},
+    {"text": "Check the ordered pair again.", "row": "Evaluate"}
+  ],
+  "crossCurricular": [
+    {"area": "College readiness", "text": "As STEM learners preparing for college, keep checking that each input is paired with exactly one output before you name the relation a function.", "row": "Explain"}
+  ],
+  "groupTasks": [
+    {
+      "name": "Fare increase",
+      "task": "Use the fare table for 0, 1, 2, and 3 trips with totals ₱0, ₱13, ₱26, and ₱39. State whether the relation is a function and describe how the fare changes.",
+      "minutes": 12,
+      "guideQuestions": ["What is the input and what is the output?", "Does each trip count have one fare total?", "What happens to the fare as trips increase?"]
+    },
+    {
+      "name": "Price decrease in the load allowance",
+      "task": "Use the ₱50 load allowance table with balances ₱50, ₱37, ₱24, and ₱11 on days 0, 1, 2, and 3. Decide whether it is a function and explain the decrease.",
+      "minutes": 12,
+      "guideQuestions": ["What are the input values?", "What are the corresponding balances?", "Does a decreasing output prevent a relation from being a function?"]
+    },
+    {
+      "name": "Number-line plot",
+      "task": "Plot the ordered pairs from the fare table, using trip count as the horizontal coordinate and fare total as the vertical coordinate. Mark the domain and range.",
+      "minutes": 12,
+      "guideQuestions": ["Which coordinate represents the trip count?", "What are the plotted points?", "What do the domain and range contain?"]
+    },
+    {
+      "name": "Error check",
+      "task": "Check this claim about the load allowance table: It is not a function because its balances decrease. Find the error and replace the claim with a correct explanation.",
+      "minutes": 12,
+      "guideQuestions": ["What condition defines a function?", "Does each day have one listed balance?", "How would you correct the claim?"]
+    }
+  ],
+  "rubric": [
+    {"name": "Function decision", "descriptors": ["Correct decision with reason", "Correct decision, brief reason", "Partly correct decision", "Decision not supported"]},
+    {"name": "Table and ordered pairs", "descriptors": ["All pairs recorded correctly", "One pair needs correction", "Several pairs need correction", "Pairs mostly missing"]},
+    {"name": "Domain and range", "descriptors": ["Both sets correct", "One set needs correction", "Both sets partly correct", "Sets not identified"]},
+    {"name": "Rule and explanation", "descriptors": ["Rule and reasoning clear", "Rule correct, reason brief", "Rule partly correct", "Rule not shown"]}
+  ],
+  "evaluate": [
+    {
+      "objectiveIndex": 0,
+      "stem": "Which table represents a function?",
+      "options": ["x: 0,1,2; y: 0,13,26", "x: 0,1,1; y: 0,13,26", "x: 0,2,2; y: 0,13,26", "x: 1,1,2; y: 0,13,26"],
+      "answerIndex": 0,
+      "stimulusText": "Each option lists x-values and their paired y-values."
+    },
+    {
+      "objectiveIndex": 0,
+      "stem": "Which table does not represent a function?",
+      "options": ["x: 0,1,2; y: 0,13,26", "x: 0,1,2; y: 50,37,24", "x: 0,1,1; y: 50,37,24", "x: 0,1,2; y: 0,13,26"],
+      "answerIndex": 2,
+      "stimulusText": "In one table, the same input is paired with two different outputs."
+    },
+    {
+      "objectiveIndex": 1,
+      "stem": "For the fare table, what are the domain and range?",
+      "options": ["D={0,1,2}; R={0,13,26}", "D={0,1,2,3}; R={0,13,26,39}", "D={0,13,26}; R={0,1,2}", "D={1,2,3}; R={13,26,39}"],
+      "answerIndex": 1,
+      "stimulusText": "Fare totals for 0, 1, 2, and 3 trips are ₱0, ₱13, ₱26, and ₱39."
+    },
+    {
+      "objectiveIndex": 1,
+      "stem": "For the load allowance table, what are the domain and range?",
+      "options": ["D={0,1,2}; R={50,37,24}", "D={50,37,24}; R={0,1,2}", "D={0,1,2,3}; R={50,37,24,11}", "D={1,2,3}; R={50,37,24}"],
+      "answerIndex": 2,
+      "stimulusText": "Balances for days 0, 1, 2, and 3 are ₱50, ₱37, ₱24, and ₱11."
+    },
+    {
+      "objectiveIndex": 2,
+      "stem": "Which rule is piecewise for a total fare f(x), where x is the number of trips?",
+      "options": ["f(x)=13x for all x≥0", "f(x)=13 if x=1; 26 if x=2", "f(x)=13x if x≤2; 26+11(x−2) if x>2", "f(x)=13+x for all x≥0"],
+      "answerIndex": 2,
+      "stimulusText": "The fare is ₱13 for each of the first 2 trips and ₱11 for each additional trip."
+    }
+  ],
+  "recapBullets": [
+    "A relation pairs inputs with outputs.",
+    "A function gives each input exactly one output.",
+    "The domain is the input set and the range is the output set."
+  ],
+  "engageBullets": [
+    "Read the jeepney fare totals and the load allowance balances.",
+    "Notice that one table increases while the other decreases.",
+    "Ask whether both relations can still be functions."
+  ],
+  "explainBullets": [
+    "Group 1 reports the fare increase and checks each trip count against its fare total.",
+    "Group 2 explains why the decreasing balance still gives one output for each day.",
+    "Group 3 plots the fare pairs and identifies the domain and range.",
+    "Group 4 corrects the claim that a decreasing output prevents a relation from being a function.",
+    "A function gives exactly one output for each input."
+  ],
+  "elaborateBullets": [
+    "Use trip count as the input for the fare table.",
+    "Write the domain, range, and rule, then compare your reasoning with a seatmate."
+  ],
+  "extendBullets": [
+    "Write a piecewise rule for the fare condition given by Ma'am.",
+    "State the input set used in your rule."
+  ],
+  "deckNotes": [
+    {"section": "Title", "notes": "Show the topic, section, teacher, and date."},
+    {"section": "Recall", "notes": "Ask for the meaning of relation before moving to function."},
+    {"section": "Engage", "notes": "Display the fare and load allowance figures exactly as printed."},
+    {"section": "Explore tasks", "notes": "Assign one of the four distinct group tasks to each group."},
+    {"section": "Report", "notes": "Record the group's different findings without changing their figures."},
+    {"section": "Definition", "notes": "Write the function definition and identify inputs and outputs."},
+    {"section": "Elaborate", "notes": "Have learners write the fare domain, range, and rule individually."},
+    {"section": "Evaluate", "notes": "Give the five-item activity sheet for individual work."},
+    {"section": "Extend", "notes": "Copy the piecewise fare assignment for homework."}
+  ],
+  "elk": {
+    "whatINeedToKnow": [
+      "A relation pairs elements from an input set with elements in an output set.",
+      "A function assigns exactly one output to each input.",
+      "The domain is the input set; the range is the set of actual outputs."
+    ],
+    "reviewWarmups": [
+      "Name the input in an ordered pair.",
+      "Read the fare total paired with 2 trips.",
+      "Identify the output set in a small table."
+    ],
+    "readingTitle": "Reading a Relation Table",
+    "readingParagraphs": [
+      "A relation can be shown as a table or as ordered pairs. The first value in each pair is the input, and the second value is the output.",
+      "A relation is a function when every input is paired with exactly one output. Outputs may increase or decrease. To check a graph, use the vertical line test: if a vertical line crosses the graph at more than one point, the graph does not represent a function."
+    ],
+    "guidedTitle": "Guided Work: Fare and Load Tables",
+    "guidedSteps": [
+      "Label the input and output in the fare table.",
+      "Write each fare entry as an ordered pair.",
+      "List the domain and range.",
+      "Check whether each input has exactly one output.",
+      "Use the same check on the load allowance table."
+    ],
+    "whatsMoreTitle": "What's More",
+    "whatsMore": [
+      "Make a table from a short relation shown as ordered pairs.",
+      "Circle any input paired with more than one output.",
+      "Write the domain and range of a function table.",
+      "Explain why a decreasing output can still belong to a function."
+    ]
+  },
+  "references": [
+    {
+      "title": "General Mathematics, Senior High School Core Curriculum Guide",
+      "publisher": "Department of Education",
+      "url": "https://www.deped.gov.ph/wp-content/uploads/2019/01/SHS-Core_General-Mathematics-CG.pdf"
+    },
+    {
+      "title": "College Algebra 2e, Functions and Function Notation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A function assigns exactly one output to each input, and the vertical line test can be used to check whether a graph represents a function.",
+      "sourceUrl": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation"
+    }
+  ]
+}

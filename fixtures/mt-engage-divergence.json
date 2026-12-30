@@ -1,0 +1,630 @@
+{
+ "topic": "Paghambal sang Kaugalingon",
+ "contentStandard": "Nagamit ang Hiligaynon sa pagpamulong sang simple nga mga panghambal nahanungod sa kaugalingon.",
+ "performanceStandard": "Nakapamulong ang bata sang malip-ot nga pagpaila sang kaugalingon kag nakasabat sa simple nga mga pamangkot.",
+ "learningCompetency": "Makapamulong sang simple nga mga panghambal nahanungod sa kaugalingon.",
+ "keyTerms": [
+  "ngaran",
+  "edad",
+  "eskwelahan",
+  "pamilya",
+  "Simple nga panghambal nga malip-ot."
+ ],
+ "objectives": [
+  {
+   "domain": "K",
+   "text": "Makasiling sang tatlo ka simple nga panghambal nahanungod sa kaugalingon."
+  },
+  {
+   "domain": "S",
+   "text": "Makasabat sa pamangkot nga \"Sin-o ka?\" kag \"Pila ka tuig ka na?\""
+  },
+  {
+   "domain": "A",
+   "text": "Magpakita sang pagsalig sa pagpakilala sang kaugalingon sa atubangan sang klase."
+  }
+ ],
+ "materials": [
+  "mga hulagway sang bata sa sari-sari store kag hardin",
+  "mga kard sang ngaran",
+  "mga kard sang malip-ot nga panghambal",
+  "manila paper",
+  "marker",
+  "krayola kag papel pangdrowing"
+ ],
+ "indicators": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "rows": [
+  {
+   "part": "Preliminary Activities",
+   "teacher": [
+    {
+     "kind": "action",
+     "text": "Nagapahamtang sang mga bata sa ila kaugalingon nga mga lingkoran kag nagasiguro nga may lugar sila sa paghulag."
+    },
+    {
+     "kind": "speech",
+     "text": "Maayong aga, Class. Pamatian ta ang nagahambal kag hatagan ta sang higayon ang kada isa."
+    },
+    {
+     "kind": "action",
+     "text": "Nagapakita sang mga hulagway kag mga kard nga wala sing madamo nga sulat, kag nagapahamtang sang krayola sa lamesa."
+    }
+   ],
+   "student": [
+    {
+     "kind": "action",
+     "text": "Nagapungko sing mahipid, nagatan-aw sa Ma'am, kag nagapangamusta sa iya mga klasmet."
+    }
+   ],
+   "annotations": [
+    {
+     "indicatorNumber": 5,
+     "body": "Ginahipos sang mga bata ang ila kaugalingon nga mga gamit kag nagabilin sang libre nga lugar sa paghulag."
+    },
+    {
+     "indicatorNumber": 6,
+     "body": "Ginhatagan sang Ma'am ang tagsa ka bata sang luwas kag patas nga kahigayunan sa pagsabat."
+    }
+   ]
+  },
+  {
+   "part": "Elicit",
+   "teacher": [
+    {
+     "kind": "speech",
+     "text": "Kon may tawo sa eskwelahan nga mamangkot sang ngaran mo, ano nga malip-ot nga panghambal ang imo isabat agod makilala ka?"
+    },
+    {
+     "kind": "speech",
+     "text": "Sakto."
+    }
+   ],
+   "student": [
+    {
+     "kind": "speech",
+     "text": "Ako si Lito."
+    }
+   ],
+   "annotations": [
+    {
+     "indicatorNumber": 2,
+     "body": "Nagsabat ang bata paagi sa pagpamulong sang iya ngaran, nga wala nagakinahanglan magbasa."
+    },
+    {
+     "indicatorNumber": 4,
+     "body": "Ginbaton sang Ma'am ang Hiligaynon nga sabat sang bata."
+    }
+   ]
+  },
+  {
+   "part": "Engage",
+   "teacher": [
+    {
+     "kind": "action",
+     "text": "Nagapakita sang hulagway sang bata nga nagapakilala sa sari-sari store kag nagakuha sang kard nga may ngaran."
+    },
+    {
+     "kind": "speech",
+     "text": "Sa sari-sari store, kon may mamangkot kon sin-o ka, ano ang una mo nga ihambal agod makilala ka?"
+    }
+   ],
+   "student": [
+    {
+     "kind": "speech",
+     "text": "Ako si Nena."
+    },
+    {
+     "kind": "speech",
+     "text": "Ako si Ben."
+    }
+   ],
+   "annotations": [
+    {
+     "indicatorNumber": 4,
+     "body": "Nagsabat ang mga bata sa Hiligaynon gamit ang ila kaugalingon nga mga ngaran."
+    },
+    {
+     "indicatorNumber": 7,
+     "body": "Ginamit sang Ma'am ang sitwasyon sa sari-sari store nga kilala sang mga bata."
+    }
+   ]
+  },
+  {
+   "part": "Explore",
+   "teacher": [
+    {
+     "kind": "action",
+     "text": "Nagapanagtag sang hulagway, kard sang ngaran, kag kard sang panghambal sa apat ka grupo."
+    },
+    {
+     "kind": "speech",
+     "text": "Hambala ang imo ideya sing mabatian, kag gamita ang mga hulagway sa paghimo sang malip-ot nga pagpaila."
+    },
+    {
+     "kind": "speech",
+     "text": "Magpabilin kamo sa inyo grupo kag pamatian ang tagsa ka miyembro. Make sure everyone gets a turn."
+    },
+    {
+     "kind": "speech",
+     "text": "You have 12 minutes."
+    },
+    {
+     "kind": "action",
+     "text": "Naglibot sa mga grupo, nagapamati sa ila Hiligaynon nga mga panghambal, kag nagahatag sang malumo nga bulig kon may nagapangita sang pulong."
+    }
+   ],
+   "student": [
+    {
+     "kind": "action",
+     "text": "Nagatrabaho sa apat ka grupo, nagapamati sa mga kard kag hulagway, kag nagasugilanon sing tagsa-tagsa."
+    }
+   ],
+   "annotations": [
+    {
+     "indicatorNumber": 3,
+     "body": "Nagpili ang mga grupo sang ila kaugalingon nga mga pulong kag mga hulagway sa paghimo sang pagpaila."
+    },
+    {
+     "indicatorNumber": 8,
+     "body": "Naggamit ang mga bata sang Hiligaynon kag hulagway sang hardin sang eskwelahan sa buluhaton."
+    }
+   ]
+  },
+  {
+   "part": "Explain",
+   "teacher": [
+    {
+     "kind": "speech",
+     "text": "Let us hear from Group 1. Ipakigbahin ninyo ang inyo nakita sa hulagway kag sa mga kard."
+    },
+    {
+     "kind": "speech",
+     "text": "Group 2, ano ang inyo nakita sa paghulagway sang kaugalingon?"
+    },
+    {
+     "kind": "speech",
+     "text": "Tama. Group 3, ano nga sayop ang inyo nakita sa panghambal?"
+    },
+    {
+     "kind": "speech",
+     "text": "Group 4, ano ang inyo nakita sa pagpares sang hulagway kag panghambal, kag ano ang pamangkot ninyo sa klase?"
+    },
+    {
+     "kind": "speech",
+     "text": "Ang ngaran, edad, eskwelahan, kag pamilya mahimo mangin bahin sang pagpaila. Ano ang pareho nga nakita sa pag-abiabi sa tindahan, pagsaysay sa hardin, pagpangita sang sayop, kag pagpares sang hulagway kag panghambal?"
+    },
+    {
+     "kind": "action",
+     "text": "Nagasulat sa manila paper sang tatlo ka malip-ot nga panghambal nga nasiling sang mga grupo."
+    },
+    {
+     "kind": "speech",
+     "text": "Ang Simple nga panghambal nga malip-ot amo ang panghambal nga madasig mahambal kag nagasugid sang isa ka butang nahanungod sa aton. Ang pagpaila sing maisog kag matinahuron nagapakita sang pagtahod sa kaugalingon kag sa aton lugar."
+    }
+   ],
+   "student": [
+    {
+     "kind": "speech",
+     "text": "Group 1: Ako si Lito."
+    },
+    {
+     "kind": "speech",
+     "text": "Sa hulagway sang hardin, ang bata nagasiling sang iya ngaran kag nagasugid kon diin siya nagatuon, kay amo ini ang mga butang nga makabulig sa pagpaila sa iya."
+    },
+    {
+     "kind": "speech",
+     "text": "Ako si Nena. Pito."
+    },
+    {
+     "kind": "speech",
+     "text": "Group 4: Pareho ang hulagway kag ang panghambal. Class, ano inyo paborito nga panghambal sa pagpaila?"
+    },
+    {
+     "kind": "speech",
+     "text": "Pareho sila nga nagasugid sang isa ka butang nahanungod sa kaugalingon. Mahimo ko ihambal ang akon ngaran kag edad."
+    }
+   ],
+   "annotations": [
+    {
+     "indicatorNumber": 1,
+     "body": "Ginbutang sang Ma'am sa manila paper ang mga panghambal nga ginpili sang mga bata."
+    },
+    {
+     "indicatorNumber": 9,
+     "body": "Ginkumpirma sang Ma'am ang sabat sang Grupo 3 antes niya ginpangabay ang sunod nga grupo."
+    }
+   ]
+  },
+  {
+   "part": "Elaborate",
+   "teacher": [
+    {
+     "kind": "speech",
+     "text": "Kon ara ka sa hardin sang eskwelahan upod sa bag-o mo nga abyan, ano ang duha ka panghambal nga mahimo mo gamiton sa pagpaila?"
+    },
+    {
+     "kind": "action",
+     "text": "Nagahatag sang papel kag krayola kag nagapangayo sa mga bata nga magdrowing sang ila kaugalingon kag magbutang sang ila ngaran sa paagi nga kaya nila."
+    },
+    {
+     "kind": "speech",
+     "text": "May gusto bala magpakita sang iya drowing kag magpahambal sang iya pagpaila?"
+    }
+   ],
+   "student": [
+    {
+     "kind": "answer",
+     "text": "Nagdrowing sang kaugalingon kag nagbutang sang ngaran sa papel."
+    },
+    {
+     "kind": "speech",
+     "text": "Ako si Rosa. Walo na ako ka tuig."
+    }
+   ],
+   "annotations": [
+    {
+     "indicatorNumber": 3,
+     "body": "Naghimo ang bata sang kaugalingon nga drowing kag nagpili sang iya kaugalingon nga panghambal."
+    },
+    {
+     "indicatorNumber": 7,
+     "body": "Ginhatagan sang Ma'am sang higayon ang mga boluntaryo nga magpakita sang ila obra."
+    }
+   ]
+  },
+  {
+   "part": "Evaluate",
+   "teacher": [
+    {
+     "kind": "speech",
+     "text": "Pamatii ang tatlo ka pamangkot kag sabta ini sing tin-aw. Dayon magdrowing sang imo kaugalingon kag ibutang ang imo ngaran."
+    },
+    {
+     "kind": "action",
+     "text": "Nagapamangkot sing isa-isa kag nagahatag sang hilum nga tion sa mga bata sa pagsabat kag pagdrowing."
+    }
+   ],
+   "student": [
+    {
+     "kind": "speech",
+     "text": "Nagasabat sa pamangkot kag nagadrowing sang kaugalingon nga may ngaran."
+    }
+   ],
+   "annotations": [
+    {
+     "indicatorNumber": 2,
+     "body": "Nagsabat ang bata sa pamangkot nga nabatian kag nagdrowing sang iya kaugalingon."
+    },
+    {
+     "indicatorNumber": 9,
+     "body": "Nagahatag ang Ma'am sang hilum nga tion samtang ginapamatian niya ang sabat sang kada bata."
+    }
+   ]
+  },
+  {
+   "part": "Extend",
+   "teacher": [
+    {
+     "kind": "speech",
+     "text": "Sa balay, ipakita sa isa ka miyembro sang pamilya ang imo drowing kag ihambal ang tatlo ka malip-ot nga pagpaila nahanungod sa imo kaugalingon."
+    },
+    {
+     "kind": "speech",
+     "text": "May pamangkot bala kon paano mo ihambal ang imo pagpaila sa balay?"
+    }
+   ],
+   "student": [
+    {
+     "kind": "speech",
+     "text": "Wala, Ma'am. Mahambal ko ang akon ngaran kag edad."
+    }
+   ],
+   "annotations": [
+    {
+     "indicatorNumber": 6,
+     "body": "Ginhatagan sang Ma'am ang mga bata sang mahimo nila nga buluhaton upod sa pamilya."
+    },
+    {
+     "indicatorNumber": 8,
+     "body": "Ginpili ang pamilya bilang kasaligan nga kaistorya para sa Hiligaynon nga pagpaila sa balay."
+    }
+   ]
+  }
+ ],
+ "motherTongue": [
+  {
+   "text": "Sin-o ka?",
+   "gloss": "Who are you?",
+   "role": "prompt"
+  },
+  {
+   "text": "Ako si Nena.",
+   "gloss": "I am Nena.",
+   "role": "answer"
+  },
+  {
+   "text": "Pila ka tuig ka na?",
+   "gloss": "How old are you?",
+   "role": "prompt"
+  }
+ ],
+ "ipConnection": {
+  "text": "Class, ang pagpamulong sang aton ngaran kag pamilya sa Hiligaynon nagapakita sang pagtahod sa aton kaugalingon kag sa aton panimalay.",
+  "sourceRef": "Republic Act No. 10533"
+ },
+ "feedback": [
+  {
+   "text": "Sakto.",
+   "row": "Elicit"
+  },
+  {
+   "text": "Nami nga pagpamulong. Ano nga pulong ang nakabulig sa aton pagkilala sa bata?",
+   "row": "Engage"
+  },
+  {
+   "text": "Try again. Pamatian anay ang katapusan nga pulong.",
+   "row": "Explore"
+  }
+ ],
+ "crossCurricular": [
+  {
+   "area": "Arts",
+   "text": "Ipakita ang imo kaugalingon paagi sa drowing, dayon butangi ini sang imo ngaran.",
+   "row": "Elaborate"
+  }
+ ],
+ "groupTasks": [
+  {
+   "name": "Pag-abiabi sa tindahan",
+   "task": "Tan-awa ang hulagway sang bata sa sari-sari store. Himoa ang iya una nga panghambal sa pagpaila kag ipahambal ini sa grupo.",
+   "minutes": 3,
+   "guideQuestions": [
+    "Ano ang mahimo ihambal sang bata agod makilala siya?",
+    "Ano nga pulong sa panghambal ang nagasugid sang iya ngaran?"
+   ]
+  },
+  {
+   "name": "Pagsaysay sa hardin",
+   "task": "Pilia ang hulagway sa hardin sang eskwelahan kag isaysay ang bata sa duha ka malip-ot nga panghambal nahanungod sa iya kaugalingon.",
+   "minutes": 3,
+   "guideQuestions": [
+    "Ano ang una nga panghambal sang bata?",
+    "Ano pa ang mahimo niya isugid nahanungod sa iya kaugalingon?"
+   ]
+  },
+  {
+   "name": "Pangitaon ang sayop",
+   "task": "Pamatii ang panghambal nga Ako si pito. Pangitaa kon ano ang wala nagakaigo kag usba ini sa paagi nga nagasugid sang ngaran.",
+   "minutes": 3,
+   "guideQuestions": [
+    "Ano ang ginahambal sang bata?",
+    "Ano nga pulong ang dapat ilislan agod mangin pagpaila sang ngaran?"
+   ]
+  },
+  {
+   "name": "Pagpares sang hulagway kag hambal",
+   "task": "Ipares ang hulagway sang bata sa kard nga nagasugid sang iya ngaran, edad, ukon eskwelahan. Hambala kon ano ang ginapakita sang imo napilian.",
+   "minutes": 3,
+   "guideQuestions": [
+    "Ano ang makita sa hulagway?",
+    "Ano ang ginapamulong sang kard nga imo ginpili?"
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "name": "Pagpahayag sang ngaran",
+   "descriptors": [
+    "Nagsiling sing tin-aw",
+    "Nagsiling matapos ang pahinumdom",
+    "Nagsiling upod ang bulig",
+    "Wala pa nakasiling"
+   ]
+  },
+  {
+   "name": "Pagsabat sa pamangkot",
+   "descriptors": [
+    "Nagsabat sing nagakaigo",
+    "Nagsabat matapos ang pahinumdom",
+    "Nagsabat upod ang bulig",
+    "Wala pa nakasabat"
+   ]
+  },
+  {
+   "name": "Tatlo ka malip-ot nga panghambal",
+   "descriptors": [
+    "Tatlo ka panghambal",
+    "Duha ka panghambal",
+    "Isa ka panghambal",
+    "Wala pa nakapamulong"
+   ]
+  },
+  {
+   "name": "Pagsalig sa pagpaila",
+   "descriptors": [
+    "Naghambal nga maisog",
+    "Naghambal matapos dasigon",
+    "Naghambal upod bulig",
+    "Wala pa nagpakilala"
+   ]
+  }
+ ],
+ "evaluate": [
+  {
+   "objectiveIndex": 1,
+   "stem": "Pamangkot sang Ma'am: Sin-o ka? Pilia ang sabat nga nagasiling sang imo ngaran.",
+   "options": [
+    "Ako si Nena.",
+    "Ako si Lito.",
+    "Ako si Rosa.",
+    "Ako si Ben."
+   ],
+   "answerIndex": 0,
+   "stimulusText": "Pamangkot nga mabatian: Sin-o ka?"
+  },
+  {
+   "objectiveIndex": 1,
+   "stem": "Pamangkot sang Ma'am: Pila ka tuig ka na? Pilia ang sabat nga nagasiling sang edad.",
+   "options": [
+    "Ako si Nena.",
+    "Pito na ako ka tuig.",
+    "Nagatuon ako diri.",
+    "Ako ang manghod."
+   ],
+   "answerIndex": 1,
+   "stimulusText": "Pamangkot nga mabatian: Pila ka tuig ka na?"
+  },
+  {
+   "objectiveIndex": 0,
+   "stem": "Pilia ang panghambal nga nagasugid sang ngaran sang bata.",
+   "options": [
+    "Ako si Lito.",
+    "Pito na ako ka tuig.",
+    "Nagatuon ako diri.",
+    "Upod ko ang pamilya."
+   ],
+   "answerIndex": 0,
+   "stimulusText": "Hulagway sang bata nga nagapakilala."
+  },
+  {
+   "objectiveIndex": 0,
+   "stem": "Pilia ang panghambal nga nagasugid sang edad sang bata.",
+   "options": [
+    "Ako si Nena.",
+    "Upod ko ang pamilya.",
+    "Pito na ako ka tuig.",
+    "Nagatuon ako diri."
+   ],
+   "answerIndex": 2,
+   "stimulusText": "Hulagway sang bata nga nagasugid sang iya edad."
+  },
+  {
+   "objectiveIndex": 0,
+   "stem": "Pilia ang panghambal nga nagasugid kon diin nagatuon ang bata.",
+   "options": [
+    "Ako si Rosa.",
+    "Upod ko ang pamilya.",
+    "Walo na ako ka tuig.",
+    "Nagatuon ako sa eskwelahan."
+   ],
+   "answerIndex": 3,
+   "stimulusText": "Hulagway sang bata nga nagasugid sang iya eskwelahan."
+  }
+ ],
+ "recapBullets": [
+  "Nakasiling ang mga bata sang ila ngaran.",
+  "Nagsabat sila sa pamangkot nahanungod sa edad.",
+  "Naghimo sila sang drowing nga may ngaran."
+ ],
+ "engageBullets": [
+  "Ipakita ang hulagway sang bata sa sari-sari store.",
+  "Pamangkuta kon ano ang mahimo ihambal sang bata agod makilala siya."
+ ],
+ "explainBullets": [
+  "Pamatian ang mga report sang apat ka grupo.",
+  "Ihambal liwat ang mga malip-ot nga panghambal nga ginpili sang mga bata.",
+  "Ipakita nga ang ngaran kag edad mahimo ihambal sa pagpaila.",
+  "Ipaathag nga ang eskwelahan kag pamilya mahimo man mahambal kon nagapakilala."
+ ],
+ "elaborateBullets": [
+  "Magdrowing sang kaugalingon kag ibutang ang ngaran.",
+  "Ipakilala ang kaugalingon gamit ang malip-ot nga panghambal."
+ ],
+ "extendBullets": [
+  "Ipakita ang drowing sa isa ka miyembro sang pamilya.",
+  "Ihambal sa balay ang tatlo ka panghambal nahanungod sa kaugalingon."
+ ],
+ "deckNotes": [
+  {
+   "section": "Preliminary Activities",
+   "notes": "Tion: 3 minutos. Ihanda ang papel kag mga krayola sa lamesa antes magsulod ang mga bata."
+  },
+  {
+   "section": "Elicit",
+   "notes": "Tion: 4 minutos. Pamatian ang sabat sang mga bata kag batuna ang mga Hiligaynon nga pulong nga ila nahibaluan."
+  },
+  {
+   "section": "Engage",
+   "notes": "Tion: 5 minutos. Ipakita ang hulagway antes mamangkot kag hatagi sang tion ang duha ka bata sa pagsabat."
+  },
+  {
+   "section": "Explore",
+   "notes": "Tion: 12 minutos. Igrupo ang 35 ka bata sa apat ka grupo; ipanghatag ang mga kard kag hulagway, kag pasugtan ang tagsa ka bata sa grupo nga makasiling."
+  },
+  {
+   "section": "Explain",
+   "notes": "Tion: 10 minutos. Pamatian ang report sang kada grupo, dayon isulat sa manila paper ang malip-ot nga mga panghambal nga ila nasiling."
+  },
+  {
+   "section": "Elaborate",
+   "notes": "Tion: 7 minutos. Ipaathag ang drowing paagi sa pagpamulong sang bata, indi paagi sa pagbasa sang sulat."
+  },
+  {
+   "section": "Evaluate",
+   "notes": "Tion: 6 minutos. Pamangkuta sing tagsa-tagsa ang mga bata kag kolektaha ang ila mga drowing nga may ngaran."
+  },
+  {
+   "section": "Extend",
+   "notes": "Tion: 3 minutos. Ihatag ang buluhaton sa balay kag pasabat ang pamangkot antes magtapos ang klase."
+  }
+ ],
+ "elk": {
+  "whatINeedToKnow": [
+   "Mahimo ipaila sang bata ang kaugalingon paagi sa malip-ot nga Hiligaynon nga panghambal.",
+   "Ang ngaran kag edad mahimo isabat sa pamangkot nga nabatian.",
+   "Ang pagpamulong sa atubangan sang klase ginahimo sa luwas kag matinahuron nga paagi."
+  ],
+  "reviewWarmups": [
+   "Pamangkuta ang bata sang iya ngaran.",
+   "Ipahambal ang Ako si Nena gamit ang iya kaugalingon nga ngaran.",
+   "Ipakita ang hulagway sang bata kag pamangkuta kon ano ang makita."
+  ],
+  "readingTitle": "Pamatian nga Istorya: Ako si Rosa",
+  "readingParagraphs": [
+   "Ako si Rosa. Nagatuon ako sa eskwelahan.",
+   "Pito na ako ka tuig. Upod ko ang akon pamilya."
+  ],
+  "guidedTitle": "Giya nga Pagpaila",
+  "guidedSteps": [
+   "Pamatian ang Ma'am nga nagasiling sang isa ka malip-ot nga panghambal.",
+   "Dungan nga isiling ang panghambal upod sa klase.",
+   "Pilia ang hulagway nga nagakaigo sa panghambal.",
+   "Magpakilala sa atubangan sang gamay nga grupo."
+  ],
+  "whatsMoreTitle": "Dugang nga Hambalanay",
+  "whatsMore": [
+   "Ihambal ang imo ngaran.",
+   "Sabta ang pamangkot nga Sin-o ka?",
+   "Ihambal kon pila ka tuig ka na.",
+   "Drowingi ang kaugalingon kag butangi sang ngaran."
+  ]
+ },
+ "references": [
+  {
+   "title": "Republic Act No. 10533, Enhanced Basic Education Act of 2013",
+   "publisher": "Official Gazette of the Republic of the Philippines",
+   "url": "https://www.officialgazette.gov.ph/2013/05/15/republic-act-no-10533/"
+  },
+  {
+   "title": "Department of Education",
+   "publisher": "Department of Education, Republic of the Philippines",
+   "url": "https://www.deped.gov.ph/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Ang Republic Act No. 10533 naglatid sang Enhanced Basic Education Program sa Pilipinas.",
+   "sourceUrl": "https://www.officialgazette.gov.ph/2013/05/15/republic-act-no-10533/"
+  }
+ ]
+}

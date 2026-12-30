@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# environment files: real values live in .env, only the blank template is committed
+.env
+.env.*
+!.env.example
+
+# generated / scratch material
+.tmp/
+renders/
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db

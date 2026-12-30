@@ -1,0 +1,2544 @@
+{
+  "schemaVersion": "1.2.0",
+  "meta": {
+    "schoolName": "Negros Occidental National High School",
+    "division": "Division of Negros Occidental",
+    "region": "Region VI, Western Visayas",
+    "teacherName": "Mary Rose T. Escalante",
+    "teacherPosition": "Teacher III",
+    "reviewerName": "Gemmabeth N. Gicole",
+    "reviewerPosition": "Master Teacher I",
+    "observerName": "Sharon S. Villagracia",
+    "observerPosition": "OIC, Science Department",
+    "gradeLevel": "10",
+    "section": "Rizal",
+    "learningArea": "Science",
+    "term": "2nd term",
+    "week": 5,
+    "day": 2,
+    "date": "Nov. 20, 2026",
+    "time": "10:30 to 11:20 AM",
+    "durationMinutes": 50,
+    "schoolYear": "2026-2027",
+    "motherTongue": "Hiligaynon",
+    "flags": {
+      "includePerformanceStandard": false,
+      "showIlawLabels": false,
+      "includeAiDeclaration": true,
+      "includeImages": true,
+      "includeRubrics": true,
+      "includeCharts": true,
+      "includeVideoLinks": true,
+      "lowInkMode": false
+    },
+    "aiDeclaration": {
+      "tool": "Easy Planning (drafting assistant)",
+      "reason": "drafting the learning objectives, the Explore activity options and the English of this lesson plan, all of which I reviewed and confirmed",
+      "activityDescription": "proposing objectives, proposing the group activity options I chose from, and writing the teacher and learner script, the annotations and the assessment items",
+      "purposes": [
+        "lesson planning",
+        "content generation",
+        "assessment item drafting",
+        "providing feedback"
+      ],
+      "prompts": [
+        "Draft three KSA objectives for G10 Science competency \"Identify evidence of global warming and climate change\".",
+        "Propose three Explore activities for a 50-minute Grade 10 Science class with no projector.",
+        "Draft the teacher script for an Explore group task on the Mauna Loa carbon dioxide table, Grade 10, twelve minutes, four roles.",
+        "Draft three annotation sentences linking random color-strip grouping to PPST 2.2.2 for this lesson"
+      ]
+    }
+  },
+  "inputs": {
+    "learnerLevel": "Approaching Proficiency",
+    "classSize": 42,
+    "learnerNeeds": {
+      "indigenousLearners": true,
+      "learnersWithDisabilities": false,
+      "emergingLiteracy": false,
+      "emergingNumeracy": true,
+      "multilingual": true
+    },
+    "availableResources": {
+      "projector": false,
+      "internet": false,
+      "printing": true,
+      "reliableElectricity": true
+    },
+    "contextNotes": "Barangay in southern Negros Occidental. Rice and sugarcane farming. Rains arrive later than they did twenty years ago and two wells run low by March.",
+    "voiceSampleRef": "uploads/teacher-past-plan-2026-08.docx"
+  },
+  "partI": {
+    "topic": "Evidence of Global Warming and Climate Change",
+    "contentStandard": "Climate change and its impacts on the environment and people pose serious challenges which require solutions and action at local and global levels.",
+    "contentStandardStatus": "official",
+    "learningCompetency": "Identify evidence of global warming and climate change.",
+    "keyTerms": [
+      "carbon dioxide",
+      "sea ice",
+      "evidence"
+    ],
+    "objectives": [
+      {
+        "domain": "K",
+        "text": "Identify three lines of scientific evidence that global warming is happening.",
+        "alignedToCompetency": true
+      },
+      {
+        "domain": "S",
+        "text": "Interpret a carbon dioxide table and a temperature table to describe the direction and the rate of change.",
+        "alignedToCompetency": true
+      },
+      {
+        "domain": "A",
+        "text": "Write one measurable pledge that lowers greenhouse gas emissions at home or in school.",
+        "alignedToCompetency": true
+      }
+    ],
+    "learningMaterials": [
+      "Activity Sheets",
+      "Printed data tables for the four groups",
+      "Arctic sea ice photographs",
+      "Manila paper",
+      "Markers",
+      "Ruler",
+      "Rubric"
+    ],
+    "learningResources": [
+      {
+        "title": "Evidence: How Do We Know Climate Change Is Real?",
+        "publisher": "NASA Global Climate Change",
+        "url": "https://climate.nasa.gov/evidence/",
+        "accessed": "2026-11-25"
+      },
+      {
+        "title": "Climate Change 2021: The Physical Science Basis, Summary for Policymakers (AR6)",
+        "publisher": "Intergovernmental Panel on Climate Change",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/",
+        "accessed": "2026-11-25"
+      },
+      {
+        "title": "Trends in Atmospheric Carbon Dioxide, Mauna Loa",
+        "publisher": "NOAA Global Monitoring Laboratory",
+        "url": "https://gml.noaa.gov/ccgg/trends/",
+        "accessed": "2026-11-25"
+      },
+      {
+        "title": "The Keeling Curve",
+        "publisher": "Scripps Institution of Oceanography, UC San Diego",
+        "url": "https://keelingcurve.ucsd.edu/",
+        "accessed": "2026-11-25"
+      },
+      {
+        "title": "Climate Change: Global Temperature",
+        "publisher": "NOAA Climate.gov",
+        "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature",
+        "accessed": "2026-11-25"
+      },
+      {
+        "title": "Grade 10 Science Learner’s Material",
+        "publisher": "Department of Education, Philippines",
+        "url": "https://deped.gov.ph",
+        "accessed": "2026-11-25"
+      }
+    ]
+  },
+  "partII": [
+    {
+      "part": "Preliminary Activities",
+      "teacherActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "1. Prayer and Greetings"
+            }
+          ],
+          "bold": true,
+          "role": "heading"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Good morning, Grade 10. Let us begin with a short moment of prayer. You may pray in the way of your own faith, or we may keep a moment of silence together.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Thank you. Please take your seats.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "2. Checking of Attendance"
+            }
+          ],
+          "bold": true,
+          "role": "heading"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Class secretary, please tell us who is absent today.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "3. Classroom Rules and Environment Check"
+            }
+          ],
+          "bold": true,
+          "role": "heading"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Please arrange your chairs, keep your phones inside your bags, and check that the floor around you is clear. We will move between group stations later, so the walkways have to stay open.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "4. Mood Check"
+            }
+          ],
+          "bold": true,
+          "role": "heading"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Teacher draws three weather symbols on the board: a sun, a sun behind a cloud, and a rain cloud.)"
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Point to the symbol that matches your emotional weather today. Are you sunny, partly cloudy, or rainy? There is no wrong answer.\""
+            }
+          ],
+          "role": "speech"
+        }
+      ],
+      "studentActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(One learner leads the prayer. The class bows their heads or keeps silent.)"
+            }
+          ],
+          "role": "action"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Good morning, Ma’am!\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners arrange their chairs, keep their phones, and check the floor around their desks.)"
+            }
+          ],
+          "role": "action"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Sunny, Ma’am.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Partly cloudy, Ma’am, because I am a little tired.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners raise a hand or point to the symbol that matches how they feel.)"
+            }
+          ],
+          "role": "action"
+        }
+      ],
+      "annotations": [
+        {
+          "indicatorNumber": 5,
+          "ppstCode": "2.1.2",
+          "shortName": "Safe and Secure Learning Environment",
+          "body": "The routines follow a fixed order the class already knows: prayer, attendance, rules, mood check. Because the sequence is predictable, learners settle quickly and the walkways stay clear for the group work later in the lesson."
+        },
+        {
+          "indicatorNumber": 6,
+          "ppstCode": "2.2.2",
+          "shortName": "Fairness, Respect and Care",
+          "body": "The mood check gives every learner the same chance to be noticed without being singled out. A learner may answer \"rainy\" and the teacher accepts it without asking for a reason in front of the class."
+        },
+        {
+          "indicatorNumber": 7,
+          "ppstCode": "3.2.2",
+          "shortName": "Learner-Centered Culture",
+          "body": "Learners answer the mood check in whichever language feels natural to them, and the teacher draws the symbols instead of using one cultural reference, so learners from different backgrounds read the same chart."
+        }
+      ]
+    },
+    {
+      "part": "Elicit",
+      "teacherActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Before we begin, let us look back at what we discussed last meeting. We talked about how heat is transferred and how the atmosphere keeps the Earth warm.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Teacher shows the Arctic sea ice photograph.)"
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "image",
+          "mediaId": "arctic-ice-shrinks",
+          "widthIn": 3
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"What do you notice in this photograph? What is happening to the white area?\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Very good. Now, what do you think causes the ice to shrink?\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"That is a reasonable guess. Let us keep that idea and test it with real measurements today.\""
+            }
+          ],
+          "role": "speech"
+        }
+      ],
+      "studentActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"The white part is the ice, Ma’am, and it looks smaller than before.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Because the Earth is getting hotter.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Maybe the water is warmer now, so the ice melts faster.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Several learners copy the question into their notebooks.)"
+            }
+          ],
+          "role": "action"
+        }
+      ],
+      "annotations": [
+        {
+          "indicatorNumber": 3,
+          "ppstCode": "1.5.2",
+          "shortName": "Critical and Creative Thinking",
+          "body": "The teacher asks an open question about a photograph before giving any term. Learners compare, infer and predict instead of recalling a definition, and the second question pushes them from observation to cause."
+        },
+        {
+          "indicatorNumber": 9,
+          "ppstCode": "5.3.2",
+          "shortName": "Timely, Accurate and Constructive Feedback",
+          "body": "Each answer is acknowledged at once and the useful part is named, as in \"that is a reasonable guess\". The teacher also says the idea will be tested, so learners know their thinking is being used rather than merely praised."
+        }
+      ]
+    },
+    {
+      "part": "Engage",
+      "teacherActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Sang bata pa ako, kon Disyembre, malamig gid ang hangin diri sa aton. (When I was a child, the air here in December was really cold.)\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Kamo, ano ang nabatyagan ninyo sa panahon subong? (You, what do you notice about the weather now?)\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Teacher writes two claims on the board.)"
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "table",
+          "headers": [
+            "Claim",
+            "What the learner says"
+          ],
+          "rows": [
+            [
+              "Student A",
+              "\"The Earth is getting warmer because today is very hot.\""
+            ],
+            [
+              "Student B",
+              "\"The Earth is getting warmer because temperature records show a slow rise over many decades.\""
+            ]
+          ],
+          "widthsIn": [
+            1,
+            2.3
+          ],
+          "headerFill": "FFF2CC",
+          "headerTextWhite": false,
+          "fontSizePt": 9,
+          "firstColBold": true,
+          "renderAs": "table"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Read the two claims on the board. Which claim is stronger, and why? Turn to your seatmate and decide in one minute.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Who wants to explain their choice?\""
+            }
+          ],
+          "role": "speech"
+        }
+      ],
+      "studentActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Sa akon, mas mabaskog ang init subong kaysa sang una. (For me, the heat now is stronger than before.)\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Student B, Ma’am, because B has records and A only has one day.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"A is not evidence, Ma’am, because today could just be a hot day.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Pairs discuss for one minute, then three learners report.)"
+            }
+          ],
+          "role": "action"
+        }
+      ],
+      "annotations": [
+        {
+          "indicatorNumber": 4,
+          "ppstCode": "1.6.2",
+          "shortName": "Proficient Use of Mother Tongue, Filipino and English",
+          "body": "The teacher opens in Hiligaynon, gives the English meaning in the same breath, and then accepts answers in either language. The discussion does not stall on vocabulary, and learners hear the academic idea in both languages."
+        },
+        {
+          "indicatorNumber": 7,
+          "ppstCode": "3.2.2",
+          "shortName": "Learner-Centered Culture",
+          "body": "The hook begins from the learners’ own memory of December weather in their barangay, so the lesson starts from their lived context rather than from a textbook example set elsewhere."
+        },
+        {
+          "indicatorNumber": 3,
+          "ppstCode": "1.5.2",
+          "shortName": "Critical and Creative Thinking",
+          "body": "Two competing claims force learners to weigh a record against a single experience and to justify the choice. That is analysis and evaluation, not recall."
+        }
+      ]
+    },
+    {
+      "part": "Explore",
+      "teacherActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Present the objectives of the day’s activity."
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Remember from our Physics lesson that heat moves from warmer to cooler objects. You will use that idea today.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"I will hand each of you a colored strip. Keep it, and find the classmates with the same color.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Teacher distributes the strips at random. Learners form four groups by color.)"
+            }
+          ],
+          "role": "action"
+        },
+        {
+          "kind": "groupTask",
+          "heading": "Group 1: Reading the Carbon Dioxide Record",
+          "task": "Study the table of carbon dioxide measured at Mauna Loa. Describe the direction of the change and estimate how much the value rose between 1960 and 2020.",
+          "blocks": [
+            {
+              "kind": "table",
+              "headers": [
+                "Year",
+                "Carbon dioxide (ppm)"
+              ],
+              "rows": [
+                [
+                  "1960",
+                  "317"
+                ],
+                [
+                  "1980",
+                  "339"
+                ],
+                [
+                  "2000",
+                  "369"
+                ],
+                [
+                  "2020",
+                  "414"
+                ]
+              ],
+              "widthsIn": [
+                1.1,
+                1.9
+              ],
+              "headerFill": "FFF2CC",
+              "headerTextWhite": false,
+              "fontSizePt": 9,
+              "firstColBold": true,
+              "caption": "Atmospheric carbon dioxide at Mauna Loa, selected years (NOAA Global Monitoring Laboratory).",
+              "renderAs": "table"
+            }
+          ],
+          "guideQuestions": [
+            "In which year was the carbon dioxide value lowest, and what was it?",
+            "By how much did the value rise from 1960 to 2020?",
+            "Is the rise steady, or is it getting faster? Point to the numbers that support your answer."
+          ],
+          "minutes": 12
+        },
+        {
+          "kind": "groupTask",
+          "heading": "Group 2: Reading the Temperature Record",
+          "task": "Study the table of the global average temperature anomaly by decade. Say whether each decade is warmer or cooler than the 20th century average, and describe the trend.",
+          "blocks": [
+            {
+              "kind": "table",
+              "headers": [
+                "Decade",
+                "Anomaly (°C)"
+              ],
+              "rows": [
+                [
+                  "1960 to 1969",
+                  "0.03 below average"
+                ],
+                [
+                  "1980 to 1989",
+                  "0.19 above average"
+                ],
+                [
+                  "2000 to 2009",
+                  "0.61 above average"
+                ],
+                [
+                  "2010 to 2019",
+                  "0.95 above average"
+                ]
+              ],
+              "widthsIn": [
+                1.2,
+                1.7
+              ],
+              "headerFill": "FFF2CC",
+              "headerTextWhite": false,
+              "fontSizePt": 9,
+              "firstColBold": true,
+              "caption": "Global average surface temperature anomaly by decade (NASA GISS, as reported by NOAA Climate.gov).",
+              "renderAs": "table"
+            }
+          ],
+          "guideQuestions": [
+            "Which decade was the warmest, and how far above the average was it?",
+            "Compare the 1980s with the 2010s. How much did the anomaly change?",
+            "Does the temperature record move in the same direction as the carbon dioxide record? Explain."
+          ],
+          "minutes": 12
+        },
+        {
+          "kind": "groupTask",
+          "heading": "Group 3: Reading the Ice Record",
+          "task": "Compare the two satellite views of Arctic sea ice. Describe what changed between the two years and connect the change to the temperature record you have just seen.",
+          "blocks": [
+            {
+              "kind": "image",
+              "mediaId": "arctic-ice-comparison",
+              "widthIn": 2.4
+            }
+          ],
+          "guideQuestions": [
+            "What is the white area in both images?",
+            "Describe the difference in the white area between the two images.",
+            "Which of the first three records best explains the change you see, and why?"
+          ],
+          "minutes": 12
+        },
+        {
+          "kind": "groupTask",
+          "heading": "Group 4: Reading the Local Record",
+          "task": "Read the short account of the barangay record below. List two changes the community has noticed, and say whether these changes match the global records.",
+          "blocks": [
+            {
+              "kind": "para",
+              "runs": [
+                {
+                  "text": "Barangay record, as recalled by the barangay health worker and two farmers in November 2026. The rainy season used to begin in the last week of May, and now it often begins in the middle of June. The residents also report that afternoon heat in April feels stronger than it did twenty years ago, and that two wells in the barangay now run low by March instead of May."
+                }
+              ],
+              "italic": true
+            }
+          ],
+          "guideQuestions": [
+            "Which two changes does the barangay record describe?",
+            "Which of these changes is about temperature, and which is about rainfall?",
+            "Do these local observations agree or disagree with the global records? Quote one number to support your answer."
+          ],
+          "minutes": 12
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Teacher shows the rubric and reads the four criteria aloud.)"
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "rubric",
+          "heading": "Rubric for the group presentation",
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "criteria": [
+            {
+              "name": "Accuracy",
+              "descriptors": [
+                "No value correct",
+                "One value correct",
+                "Most values correct",
+                "All values correct"
+              ]
+            },
+            {
+              "name": "Evidence",
+              "descriptors": [
+                "Opinion only",
+                "Points at table",
+                "Uses one number",
+                "Uses two numbers"
+              ]
+            },
+            {
+              "name": "Collaboration",
+              "descriptors": [
+                "One does all",
+                "Two work, others watch",
+                "Most contribute",
+                "All contribute"
+              ]
+            },
+            {
+              "name": "Clarity",
+              "descriptors": [
+                "Cannot be heard",
+                "Reads the paper",
+                "Explains part only",
+                "Explains clearly"
+              ]
+            }
+          ],
+          "fontSizePt": 7
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"You have twelve minutes. Leaders, keep the group on time. Presenters, you will report for two minutes. Everyone writes on the manila paper, and every member must be able to answer one question.\""
+            }
+          ],
+          "role": "speech"
+        }
+      ],
+      "studentActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners move to the four stations quietly and sit with their color group.)"
+            }
+          ],
+          "role": "action"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Group 1: The lowest value is 317 ppm in 1960, and the value in 2020 is 414 ppm, so it rose by 97 ppm."
+            }
+          ],
+          "role": "answer"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Group 2: The 2010s were the warmest, at 0.95 degrees above the average. From the 1980s to the 2010s the anomaly rose by 0.76 degrees."
+            }
+          ],
+          "role": "answer"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Group 3: The white area is sea ice. It is smaller in the later image. Warmer air and warmer water melt the ice, so this matches the temperature record."
+            }
+          ],
+          "role": "answer"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Group 4: The rains now start later, and April heat is stronger. Both match the global records, and the wells running low by March is a sign of less water."
+            }
+          ],
+          "role": "answer"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Each group writes its answers on manila paper and assigns a presenter.)"
+            }
+          ],
+          "role": "action"
+        }
+      ],
+      "annotations": [
+        {
+          "indicatorNumber": 6,
+          "ppstCode": "2.2.2",
+          "shortName": "Fairness, Respect and Care",
+          "body": "Grouping by randomly drawn color strips means no learner chooses or avoids a partner, so every learner has the same chance to work with different classmates. Assigning four distinct roles gives each member a named part to play."
+        },
+        {
+          "indicatorNumber": 2,
+          "ppstCode": "1.4.2",
+          "shortName": "Literacy and Numeracy Skills",
+          "body": "Every group works with a different representation: a two-column table, a table of anomalies, a pair of satellite images, and a written account. Learners read values, compute differences, and put the result into a sentence."
+        },
+        {
+          "indicatorNumber": 1,
+          "ppstCode": "1.1.2",
+          "shortName": "Content Knowledge across Curriculum",
+          "body": "The task connects heat transfer from Physics to the carbon dioxide record in Earth Science, and Group 4 connects both to the barangay water supply, which is a community health concern."
+        }
+      ]
+    },
+    {
+      "part": "Explain",
+      "teacherActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Let us hear from Group 1. You have two minutes.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Group 1 said the value rose by 97 ppm. Class, is that a big change for sixty years?\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Group 2, how does your record compare with Group 1?\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Teacher writes the three records on the board in one row: carbon dioxide, temperature, ice.)"
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"How do all four records fit together? If each record comes from a different instrument, why does the same story appear in all four?\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Exactly. The instruments are different, but they are measuring one system. More carbon dioxide traps more heat, the air and the sea warm, and the ice melts.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Group 3, your reading of the images was accurate and you named the mechanism.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Next time, point to the edge of the ice so the class can see what you see.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Group 4, you did the hardest thing well.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"You connected a global number to water in your own barangay.\""
+            }
+          ],
+          "role": "speech"
+        }
+      ],
+      "studentActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Group 1: 97 ppm in sixty years, Ma’am, and most of the rise happened after 1980.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Group 2: Our record also rises, and the rise is faster in the last twenty years.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"All of them show the same direction, Ma’am. The numbers are different but they all go up.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Because they are all measuring the same Earth, Ma’am.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners copy the three-row summary from the board into their notebooks.)"
+            }
+          ],
+          "role": "action"
+        }
+      ],
+      "annotations": [
+        {
+          "indicatorNumber": 3,
+          "ppstCode": "1.5.2",
+          "shortName": "Critical and Creative Thinking",
+          "body": "The synthesis question asks learners to explain why independent instruments agree, which requires them to move from four separate observations to one mechanism rather than to repeat the four findings."
+        },
+        {
+          "indicatorNumber": 9,
+          "ppstCode": "5.3.2",
+          "shortName": "Timely, Accurate and Constructive Feedback",
+          "body": "Feedback to Group 3 names what was accurate and then gives one specific next step, pointing to the ice edge. Feedback to Group 4 names the reasoning move the group made, so the class can copy the move rather than the answer."
+        },
+        {
+          "indicatorNumber": 4,
+          "ppstCode": "1.6.2",
+          "shortName": "Proficient Use of Mother Tongue, Filipino and English",
+          "body": "The teacher accepts the vocabulary in either language and restates the mechanism in plain English, so learners who think in Hiligaynon can follow the scientific sentence and still hear the correct term."
+        }
+      ]
+    },
+    {
+      "part": "Elaborate",
+      "teacherActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"As Grade 10 students in Negros Occidental, what can you do this week that actually lowers the amount of carbon dioxide released?\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Write one pledge on the colored paper. It must be something you can measure, not a general promise. \"I will save electricity\" is a wish. \"I will switch off the electric fan when I leave my room\" is a pledge.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Teacher points to the pledge board.)"
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Post your pledge on the board. We will check three of them next week.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Notice that this connects to Araling Panlipunan, because communities have to decide together how to respond, and to Edukasyon sa Pagpapakatao, because caring for the environment is a choice about values.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Some families here plant bamboo and native trees along the creek banks. Ask your parents why. Bamboo holds the soil and keeps the water cool, and that is the same idea as protecting the ice, only closer to home.\""
+            }
+          ],
+          "role": "speech"
+        }
+      ],
+      "studentActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"We can turn off the lights and the fan when we leave a room, Ma’am, because the power plant burns coal.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"We can walk to school if we live near, instead of riding a tricycle.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"We can stop burning plastic in the backyard, Ma’am, because the smoke is carbon too.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners write one measurable pledge on colored paper and post it on the pledge board.)"
+            }
+          ],
+          "role": "action"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"My pledge, Ma’am: I will unplug the rice cooker after lunch every day this week.\""
+            }
+          ],
+          "role": "speech"
+        }
+      ],
+      "annotations": [
+        {
+          "indicatorNumber": 8,
+          "ppstCode": "3.5.2",
+          "shortName": "Culturally Appropriate Strategies for Indigenous Groups",
+          "body": "The task invites learners to bring a practice from their own family and community, and the teacher gives one example from local life rather than from a distant case. Learners from indigenous families can offer their own household practice as valid evidence, and the teacher asks the class to ask their parents instead of describing the practice for them."
+        },
+        {
+          "indicatorNumber": 1,
+          "ppstCode": "1.1.2",
+          "shortName": "Content Knowledge across Curriculum",
+          "body": "The lesson links the carbon cycle in Science to community decision making in Araling Panlipunan and to values in Edukasyon sa Pagpapakatao, and the pledge makes the link concrete rather than naming it."
+        }
+      ]
+    },
+    {
+      "part": "Evaluate",
+      "teacherActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Short formative assessment."
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Please take out a quarter sheet of paper and answer the five items. Write the letter of the correct answer.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"You have eight minutes. Work alone.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Teacher reads item 1 and item 2 aloud for learners who need it.)"
+            }
+          ],
+          "role": "instruction"
+        }
+      ],
+      "studentActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners answer independently on paper.)"
+            }
+          ],
+          "role": "action"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners write the five answers and pass the papers forward.)"
+            }
+          ],
+          "role": "action"
+        }
+      ],
+      "annotations": [
+        {
+          "indicatorNumber": 2,
+          "ppstCode": "1.4.2",
+          "shortName": "Literacy and Numeracy Skills",
+          "body": "Two items require learners to read a table and compute a difference before choosing an option, so the assessment checks numeracy in a science context rather than recall of a definition."
+        },
+        {
+          "indicatorNumber": 3,
+          "ppstCode": "1.5.2",
+          "shortName": "Critical and Creative Thinking",
+          "body": "Item 4 asks learners to judge which of two claims is supported by evidence, and item 5 asks them to apply the mechanism to a new situation, so both require reasoning beyond the text."
+        },
+        {
+          "indicatorNumber": 9,
+          "ppstCode": "5.3.2",
+          "shortName": "Timely, Accurate and Constructive Feedback",
+          "body": "Papers are returned the same day with the item number marked and one written comment per learner, and the two most missed items are retaught at the start of the next meeting."
+        }
+      ]
+    },
+    {
+      "part": "Extend",
+      "teacherActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"For next meeting, ask one older person in your household what the weather was like when they were your age. Write three sentences about what they remember.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Bring your notes. We will compare your family record with the Mauna Loa record and see whether they agree.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"You may write it in English or in Hiligaynon, as long as the meaning is clear.\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Ways Forward",
+              "bold": true
+            }
+          ],
+          "role": "heading"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Learners who scored 3 or below on the assessment will join a fifteen-minute review at the start of the next meeting. They will reread the carbon dioxide table with the teacher and practise reading one value and computing one difference."
+            }
+          ],
+          "role": "instruction"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Learners who scored 4 or 5 will take the enrichment task: find one climate adaptation project in Negros Occidental, describe what problem it solves, and present it in three minutes."
+            }
+          ],
+          "role": "instruction"
+        }
+      ],
+      "studentActivity": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners write the assignment in their notebooks.)"
+            }
+          ],
+          "role": "action"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "\"Ma’am, do we write it in English or in Hiligaynon?\""
+            }
+          ],
+          "role": "speech"
+        },
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "(Learners copy the two Ways Forward options so they know which one applies to them.)"
+            }
+          ],
+          "role": "action"
+        }
+      ],
+      "annotations": [
+        {
+          "indicatorNumber": 1,
+          "ppstCode": "1.1.2",
+          "shortName": "Content Knowledge across Curriculum",
+          "body": "The assignment takes the science out of the classroom and into the household record, which links the lesson to the learners’ own community history and to the interview skills used in Araling Panlipunan."
+        },
+        {
+          "indicatorNumber": 2,
+          "ppstCode": "1.4.2",
+          "shortName": "Literacy and Numeracy Skills",
+          "body": "Learners must collect a spoken account and turn it into three written sentences, and then compare that account with a numeric record next meeting, which practises both writing and data comparison."
+        }
+      ]
+    }
+  ],
+  "language": {
+    "motherTongueLines": [
+      {
+        "text": "Sang bata pa ako, kon Disyembre, malamig gid ang hangin diri sa aton.",
+        "gloss": "When I was a child, the air here in December was really cold.",
+        "row": "Engage",
+        "verified": false,
+        "source": "Draft wording, pending teacher verification against config/mother-tongue/hiligaynon.json"
+      },
+      {
+        "text": "Kamo, ano ang nabatyagan ninyo sa panahon subong?",
+        "gloss": "You, what do you notice about the weather now?",
+        "row": "Engage",
+        "verified": false
+      },
+      {
+        "text": "Sa akon, mas mabaskog ang init subong kaysa sang una.",
+        "gloss": "For me, the heat now is stronger than before.",
+        "row": "Engage",
+        "verified": false
+      }
+    ],
+    "ipConnection": {
+      "text": "Some families here plant bamboo and native trees along the creek banks. Ask your parents why. Bamboo holds the soil and keeps the water cool, and that is the same idea as protecting the ice, only closer to home.",
+      "sourceRef": "Teacher contextualization notes, November 2026",
+      "row": "Elaborate",
+      "respectsCommunity": true
+    },
+    "feedbackStrategies": [
+      {
+        "text": "That is a reasonable guess. Let us keep that idea and test it with real measurements today.",
+        "row": "Elicit"
+      },
+      {
+        "text": "Group 3, your reading of the images was accurate and you named the mechanism.",
+        "row": "Explain"
+      },
+      {
+        "text": "Group 4, you did the hardest thing well.",
+        "row": "Explain"
+      }
+    ],
+    "crossCurricular": [
+      {
+        "area": "Araling Panlipunan",
+        "text": "Notice that this connects to Araling Panlipunan, because communities have to decide together how to respond",
+        "row": "Elaborate"
+      },
+      {
+        "area": "Physics",
+        "text": "Remember from our Physics lesson that heat moves from warmer to cooler objects.",
+        "row": "Explore"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "text": "Carbon dioxide at Mauna Loa was 317 ppm in 1960 and 414 ppm in 2020.",
+      "sourceUrl": "https://gml.noaa.gov/ccgg/trends/",
+      "row": "Explore"
+    },
+    {
+      "text": "The 2010s were about 0.95 degrees Celsius above the 20th century average.",
+      "sourceUrl": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature",
+      "row": "Explore"
+    },
+    {
+      "text": "Three independent records, carbon dioxide, temperature and sea ice, all point in the same direction.",
+      "sourceUrl": "https://climate.nasa.gov/evidence/",
+      "row": "Explain"
+    }
+  ],
+  "evaluate": {
+    "instruction": "Read each item. Write the letter of the correct answer on your quarter sheet of paper.",
+    "items": [
+      {
+        "id": "E1",
+        "objectiveIndex": 1,
+        "stimulusBased": true,
+        "stimulus": {
+          "table": {
+            "kind": "table",
+            "headers": [
+              "Year",
+              "Carbon dioxide (ppm)"
+            ],
+            "rows": [
+              [
+                "1960",
+                "317"
+              ],
+              [
+                "1980",
+                "339"
+              ],
+              [
+                "2000",
+                "369"
+              ],
+              [
+                "2020",
+                "414"
+              ]
+            ],
+            "widthsIn": [
+              1.1,
+              1.9
+            ],
+            "headerFill": "FFF2CC",
+            "headerTextWhite": false,
+            "fontSizePt": 9,
+            "firstColBold": true,
+            "caption": "Atmospheric carbon dioxide at Mauna Loa, selected years (NOAA Global Monitoring Laboratory).",
+            "renderAs": "table"
+          }
+        },
+        "stem": "Using the table, by how much did the carbon dioxide value rise between 1960 and 2020?",
+        "options": [
+          {
+            "id": "o1",
+            "text": "97 ppm"
+          },
+          {
+            "id": "o2",
+            "text": "414 ppm"
+          },
+          {
+            "id": "o3",
+            "text": "About 50 ppm"
+          },
+          {
+            "id": "o4",
+            "text": "It did not change"
+          }
+        ],
+        "answerId": "o1"
+      },
+      {
+        "id": "E2",
+        "objectiveIndex": 1,
+        "stimulusBased": true,
+        "stimulus": {
+          "text": "A barangay record shows that the rainy season now begins in the middle of June. Twenty years ago it began in the last week of May. In the same period, the afternoon heat in April became stronger."
+        },
+        "stem": "Which statement best describes what the barangay record shows?",
+        "options": [
+          {
+            "id": "o1",
+            "text": "Only the temperature changed."
+          },
+          {
+            "id": "o3",
+            "text": "The rains arrive earlier and the heat is weaker."
+          },
+          {
+            "id": "o2",
+            "text": "The rains arrive later and the heat is stronger."
+          },
+          {
+            "id": "o4",
+            "text": "Nothing in the record can be compared with the global data."
+          }
+        ],
+        "answerId": "o2"
+      },
+      {
+        "id": "E3",
+        "objectiveIndex": 0,
+        "stimulusBased": false,
+        "stem": "Which set lists three kinds of evidence that global warming is happening?",
+        "options": [
+          {
+            "id": "o1",
+            "text": "One hot afternoon, one cold night, and one storm"
+          },
+          {
+            "id": "o2",
+            "text": "Rising carbon dioxide, rising temperature, shrinking sea ice"
+          },
+          {
+            "id": "o3",
+            "text": "A weather forecast, a farmer’s opinion, and a photograph of clouds"
+          },
+          {
+            "id": "o4",
+            "text": "The number of typhoons with names, the price of rice, and the school calendar"
+          }
+        ],
+        "answerId": "o2"
+      },
+      {
+        "id": "E4",
+        "objectiveIndex": 0,
+        "stimulusBased": false,
+        "stem": "A classmate says: \"Global warming is not real because it rained and felt cold in our barangay today.\" Which response is correct?",
+        "options": [
+          {
+            "id": "o1",
+            "text": "One cold day is weather, not climate."
+          },
+          {
+            "id": "o4",
+            "text": "The cold day proves that the whole record is wrong."
+          },
+          {
+            "id": "o2",
+            "text": "The classmate is right, because rain means the air is cool."
+          },
+          {
+            "id": "o3",
+            "text": "Global warming only happens in countries far from the Philippines."
+          }
+        ],
+        "answerId": "o1"
+      },
+      {
+        "id": "E5",
+        "objectiveIndex": 2,
+        "stimulusBased": false,
+        "stem": "Which of these pledges is measurable and can actually lower carbon dioxide emissions?",
+        "options": [
+          {
+            "id": "o1",
+            "text": "I will care more about the environment."
+          },
+          {
+            "id": "o3",
+            "text": "I will tell my classmates to save the Earth."
+          },
+          {
+            "id": "o4",
+            "text": "I will think about climate change every morning."
+          },
+          {
+            "id": "o2",
+            "text": "I will unplug the rice cooker after lunch every school day this week."
+          }
+        ],
+        "answerId": "o2"
+      }
+    ]
+  },
+  "activitySheets": [
+    {
+      "groupTaskIndex": 0,
+      "groupName": "Group 1",
+      "title": "Reading the Carbon Dioxide Record",
+      "task": "Study the table of carbon dioxide measured at Mauna Loa. Describe the direction of the change and estimate how much the value rose between 1960 and 2020.",
+      "blocks": [
+        {
+          "kind": "table",
+          "headers": [
+            "Year",
+            "Carbon dioxide (ppm)"
+          ],
+          "rows": [
+            [
+              "1960",
+              "317"
+            ],
+            [
+              "1980",
+              "339"
+            ],
+            [
+              "2000",
+              "369"
+            ],
+            [
+              "2020",
+              "414"
+            ]
+          ],
+          "widthsIn": [
+            1.1,
+            1.9
+          ],
+          "headerFill": "FFF2CC",
+          "headerTextWhite": false,
+          "fontSizePt": 9,
+          "firstColBold": true,
+          "caption": "Atmospheric carbon dioxide at Mauna Loa, selected years (NOAA Global Monitoring Laboratory).",
+          "renderAs": "table"
+        }
+      ],
+      "guideQuestions": [
+        "In which year was the carbon dioxide value lowest, and what was that value?",
+        "By how much did the value rise from 1960 to 2020? Show your subtraction.",
+        "Is the rise steady, or is it getting faster? Cite two intervals to support your answer.",
+        "Write one sentence that tells an adult what this table shows."
+      ],
+      "answerLineCount": 10
+    },
+    {
+      "groupTaskIndex": 1,
+      "groupName": "Group 2",
+      "title": "Reading the Temperature Record",
+      "task": "Study the table of the global average temperature anomaly by decade. Say whether each decade is warmer or cooler than the 20th century average, and describe the trend.",
+      "blocks": [
+        {
+          "kind": "table",
+          "headers": [
+            "Decade",
+            "Anomaly (°C)"
+          ],
+          "rows": [
+            [
+              "1960 to 1969",
+              "0.03 below average"
+            ],
+            [
+              "1980 to 1989",
+              "0.19 above average"
+            ],
+            [
+              "2000 to 2009",
+              "0.61 above average"
+            ],
+            [
+              "2010 to 2019",
+              "0.95 above average"
+            ]
+          ],
+          "widthsIn": [
+            1.2,
+            1.7
+          ],
+          "headerFill": "FFF2CC",
+          "headerTextWhite": false,
+          "fontSizePt": 9,
+          "firstColBold": true,
+          "caption": "Global average surface temperature anomaly by decade (NASA GISS, as reported by NOAA Climate.gov).",
+          "renderAs": "table"
+        }
+      ],
+      "guideQuestions": [
+        "Which decade was the warmest, and how far above the average was it?",
+        "Compare the 1980s with the 2010s. How much did the anomaly change?",
+        "Does the temperature record move in the same direction as the carbon dioxide record?",
+        "Which decade would you call the turning point, and why?"
+      ],
+      "answerLineCount": 10
+    },
+    {
+      "groupTaskIndex": 2,
+      "groupName": "Group 3",
+      "title": "Reading the Ice Record",
+      "task": "Compare the two satellite views of Arctic sea ice. Describe what changed between the two years and connect the change to the temperature record you have just seen.",
+      "blocks": [
+        {
+          "kind": "image",
+          "mediaId": "arctic-ice-comparison",
+          "widthIn": 2.6
+        }
+      ],
+      "guideQuestions": [
+        "What is the white area in both images?",
+        "Describe the difference in the white area between the two images.",
+        "Which of the first three records best explains the change you see, and why?",
+        "If the white area keeps shrinking, what will happen to the dark water underneath it?"
+      ],
+      "answerLineCount": 10
+    },
+    {
+      "groupTaskIndex": 3,
+      "groupName": "Group 4",
+      "title": "Reading the Local Record",
+      "task": "Read the short account of the barangay record below. List two changes the community has noticed, and say whether these changes match the global records.",
+      "blocks": [
+        {
+          "kind": "para",
+          "runs": [
+            {
+              "text": "Barangay record, as recalled by the barangay health worker and two farmers in November 2026. The rainy season used to begin in the last week of May, and now it often begins in the middle of June. The residents also report that afternoon heat in April feels stronger than it did twenty years ago, and that two wells in the barangay now run low by March instead of May."
+            }
+          ],
+          "italic": true
+        }
+      ],
+      "guideQuestions": [
+        "Which two changes does the barangay record describe?",
+        "Which change is about temperature, and which is about rainfall?",
+        "Do these observations agree with the global records? Quote one number to support your answer.",
+        "What is one question you would ask the barangay health worker next?"
+      ],
+      "answerLineCount": 10
+    }
+  ],
+  "media": [
+    {
+      "id": "arctic-ice-shrinks",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Arctic_Sea_Ice_Shrinks.jpg",
+      "author": "NASA Goddard Space Flight Center Scientific Visualization Studio",
+      "license": "Public domain (NASA)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Arctic_Sea_Ice_Shrinks.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arctic_Sea_Ice_Shrinks.jpg",
+      "altText": "Two satellite views of Arctic sea ice side by side, showing the white ice area smaller in the later year.",
+      "caption": "Arctic sea ice at its yearly minimum, earlier year on the left and later year on the right.",
+      "longSidePx": 670
+    },
+    {
+      "id": "arctic-ice-comparison",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Arctic_Sea_Ice_Minimum_Comparison.png",
+      "author": "Jesse Allen, NASA Earth Observatory",
+      "license": "Public domain (NASA)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Arctic_Sea_Ice_Minimum_Comparison.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arctic_Sea_Ice_Minimum_Comparison.png",
+      "altText": "Comparison image of the Arctic sea ice minimum in two different years, with the smaller ice extent outlined.",
+      "caption": "Arctic sea ice minimum, two years compared.",
+      "longSidePx": 1005
+    },
+    {
+      "id": "arctic-mosaic",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Mosaic_of_the_Arctic.jpg",
+      "author": "NASA",
+      "license": "Public domain (NASA)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mosaic_of_the_Arctic.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosaic_of_the_Arctic.jpg",
+      "altText": "Satellite mosaic of the Arctic showing white sea ice across the polar ocean.",
+      "caption": "Satellite mosaic of the Arctic Ocean.",
+      "longSidePx": 5000
+    }
+  ],
+  "references": [
+    {
+      "title": "Evidence: How Do We Know Climate Change Is Real?",
+      "publisher": "NASA Global Climate Change",
+      "url": "https://climate.nasa.gov/evidence/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "title": "Climate Change 2021: The Physical Science Basis, Summary for Policymakers (AR6)",
+      "publisher": "Intergovernmental Panel on Climate Change",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "title": "Trends in Atmospheric Carbon Dioxide, Mauna Loa",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "url": "https://gml.noaa.gov/ccgg/trends/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "title": "The Keeling Curve",
+      "publisher": "Scripps Institution of Oceanography, UC San Diego",
+      "url": "https://keelingcurve.ucsd.edu/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "title": "Climate Change: Global Temperature",
+      "publisher": "NOAA Climate.gov",
+      "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature",
+      "accessed": "2026-11-25"
+    },
+    {
+      "title": "Grade 10 Science Learner’s Material",
+      "publisher": "Department of Education, Philippines",
+      "url": "https://deped.gov.ph",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "decisions": {
+    "objectives": {
+      "source": "teacher-authored",
+      "teacherInput": "K: identify three lines of evidence that global warming is happening. S: interpret a carbon dioxide record and a temperature table. A: state one thing their household can do.",
+      "finalText": "partI.objectives, three items in KSA order",
+      "editedAt": "2026-11-25T09:10:00+08:00"
+    },
+    "concepts": {
+      "source": "teacher-authored",
+      "teacherInput": "carbon dioxide, sea ice, evidence. The three records are the Mauna Loa carbon dioxide curve, the global temperature table, and the Arctic sea-ice photographs.",
+      "finalText": "partI.keyTerms and the four Explore records",
+      "editedAt": "2026-11-25T09:11:00+08:00"
+    },
+    "strategies": {
+      "source": "model-drafted-teacher-edited",
+      "teacherInput": "swap Group 2 to the temperature table and cut station time to twelve minutes",
+      "finalText": "Explore and Explain rows",
+      "editedAt": "2026-11-25T09:12:00+08:00"
+    },
+    "assessmentForm": {
+      "source": "teacher-authored",
+      "teacherInput": "five multiple choice items, two with a short data stimulus, answer key written on the board after papers are collected",
+      "finalText": "evaluate.items",
+      "editedAt": "2026-11-25T09:13:00+08:00"
+    },
+    "contextualization": {
+      "source": "teacher-authored",
+      "teacherInput": "Use the barangay water supply and the later rains, and the bamboo planted along creek banks. Ask learners to bring their own household practice.",
+      "finalText": "inputs.contextNotes and language.ipConnection",
+      "editedAt": "2026-11-25T09:13:30+08:00"
+    },
+    "lockedAt": "2026-11-25T09:14:00+08:00"
+  },
+  "review": {
+    "sections": [
+      {
+        "key": "partI",
+        "label": "Part I",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:40:00+08:00"
+      },
+      {
+        "key": "Preliminary Activities",
+        "label": "Preliminary Activities",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:41:00+08:00"
+      },
+      {
+        "key": "Elicit",
+        "label": "Elicit",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:41:00+08:00"
+      },
+      {
+        "key": "Engage",
+        "label": "Engage",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:41:00+08:00"
+      },
+      {
+        "key": "Explore",
+        "label": "Explore",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:41:00+08:00"
+      },
+      {
+        "key": "Explain",
+        "label": "Explain",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:41:00+08:00"
+      },
+      {
+        "key": "Elaborate",
+        "label": "Elaborate",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:41:00+08:00"
+      },
+      {
+        "key": "Evaluate",
+        "label": "Evaluate",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:41:00+08:00"
+      },
+      {
+        "key": "Extend",
+        "label": "Extend",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:41:00+08:00"
+      },
+      {
+        "key": "appendix",
+        "label": "Activity Sheets",
+        "reviewed": true,
+        "reviewedAt": "2026-11-25T09:42:00+08:00"
+      }
+    ]
+  },
+  "elk": {
+    "cover": {
+      "subjectGrade": "Science 10",
+      "term": "2nd term",
+      "topicLines": [
+        "Evidence of Global Warming",
+        "and Climate Change"
+      ],
+      "programBadge": "STE",
+      "mediaId": "arctic-mosaic"
+    },
+    "guideForFacilitators": [
+      "Set a quiet place where the learner can work for about forty minutes without interruption.",
+      "Read the Guide for Parents aloud once, then let the learner read the lesson on their own.",
+      "Prepare the materials listed at the start of the lesson: paper, pencil, ruler and the printed tables.",
+      "Let the learner answer the Guided Activity before checking the Answer Key at the back.",
+      "Check the Assessment only after the learner has finished, and mark the items together.",
+      "Remove the Answer Key page before giving the kit to the learner.",
+      "Write the score on the cover and return the kit to the adviser on the date given.",
+      "If the learner is stuck for more than ten minutes, read the question aloud and ask what the table shows."
+    ],
+    "guideInMotherTongue": [
+      "Maghanda sang papel, lapis, kag ruler. (Prepare paper, pencil and ruler.)",
+      "Basaha anay ang leksyon, tapos sabton ang mga pamangkot. (Read the lesson first, then answer the questions.)",
+      "Indi pagtan-awa ang Answer Key samtang nagasabat. (Do not look at the Answer Key while answering.)",
+      "Kon indi masabtan, basaha sing mabaskog ang pamangkot. (If it is not clear, read the question aloud.)"
+    ],
+    "whatINeedToKnow": [
+      "Identify three lines of scientific evidence that the Earth is warming.",
+      "Read a carbon dioxide table and a temperature table and describe the change.",
+      "Write one measurable pledge that lowers carbon dioxide emissions."
+    ],
+    "ksaTable": {
+      "knowledge": [
+        "Name the three lines of evidence for global warming.",
+        "State what carbon dioxide, temperature anomaly and sea ice extent mean."
+      ],
+      "skill": [
+        "Read values from a two-column table.",
+        "Compute a difference between two values.",
+        "Describe a trend in one sentence."
+      ],
+      "attitude": [
+        "Take responsibility for one measurable personal action.",
+        "Show care for the community water supply and the local environment."
+      ]
+    },
+    "reviewWarmups": [
+      "In one sentence, what does the atmosphere do to keep the Earth warm?",
+      "What is the difference between weather and climate?",
+      "Which gas is released when coal and oil are burned?",
+      "Name one thing your family does that uses electricity every day."
+    ],
+    "lessonProper": [
+      {
+        "heading": "1. Evidence of Global Warming: Three Records",
+        "paragraphs": [
+          "Scientists do not rely on how one day feels. They read long records from instruments. Three of those records are shown in this kit: the amount of carbon dioxide in the air, the global average temperature, and the extent of sea ice in the Arctic.",
+          "All three records point in the same direction. Carbon dioxide rises, temperature rises, and sea ice shrinks. Because the instruments are different and the records are collected in different places, agreement among them is strong evidence."
+        ],
+        "tableBlock": {
+          "kind": "table",
+          "headers": [
+            "Year",
+            "Carbon dioxide (ppm)"
+          ],
+          "rows": [
+            [
+              "1960",
+              "317"
+            ],
+            [
+              "1980",
+              "339"
+            ],
+            [
+              "2000",
+              "369"
+            ],
+            [
+              "2020",
+              "414"
+            ]
+          ],
+          "widthsIn": [
+            1.1,
+            1.9
+          ],
+          "headerFill": "FFF2CC",
+          "headerTextWhite": false,
+          "fontSizePt": 9,
+          "firstColBold": true,
+          "caption": "Atmospheric carbon dioxide at Mauna Loa, selected years (NOAA Global Monitoring Laboratory).",
+          "renderAs": "table"
+        },
+        "mediaId": "arctic-mosaic"
+      },
+      {
+        "heading": "2. Carbon Dioxide and the Blanket",
+        "paragraphs": [
+          "Carbon dioxide lets sunlight pass through the air, but it slows the escape of heat from the ground. More carbon dioxide means the heat stays longer, so the air and the sea become warmer.",
+          "The Mauna Loa record began in 1958 and is the longest continuous measurement of carbon dioxide in the world. In 1960 it read 317 parts per million. In 2020 it read 414 parts per million."
+        ]
+      },
+      {
+        "heading": "3. Temperature and Sea Ice",
+        "paragraphs": [
+          "The global average temperature is compared with the average of the whole 20th century. A value above zero means warmer than that average. The 2010s were about 0.95 degrees Celsius above it.",
+          "Sea ice in the Arctic shrinks in summer and grows back in winter. Satellite images taken at the end of summer show that the smallest yearly extent has become smaller over the decades."
+        ],
+        "tableBlock": {
+          "kind": "table",
+          "headers": [
+            "Decade",
+            "Anomaly (°C)"
+          ],
+          "rows": [
+            [
+              "1960 to 1969",
+              "0.03 below average"
+            ],
+            [
+              "1980 to 1989",
+              "0.19 above average"
+            ],
+            [
+              "2000 to 2009",
+              "0.61 above average"
+            ],
+            [
+              "2010 to 2019",
+              "0.95 above average"
+            ]
+          ],
+          "widthsIn": [
+            1.2,
+            1.7
+          ],
+          "headerFill": "FFF2CC",
+          "headerTextWhite": false,
+          "fontSizePt": 9,
+          "firstColBold": true,
+          "caption": "Global average surface temperature anomaly by decade (NASA GISS, as reported by NOAA Climate.gov).",
+          "renderAs": "table"
+        }
+      },
+      {
+        "heading": "4. Reading a Formula and a Unit",
+        "paragraphs": [
+          "The unit ppm means parts per million. A value of 414 ppm means that in every million molecules of air, 414 are carbon dioxide.",
+          "To find a change, subtract the earlier value from the later value. The formula is written below."
+        ],
+        "codeBlock": "change = later value - earlier value\n\n414 ppm - 317 ppm = 97 ppm"
+      }
+    ],
+    "readingPassage": {
+      "title": "The Well That Runs Low",
+      "paragraphs": [
+        "In a barangay in Negros Occidental, the rains used to arrive in the last week of May. Farmers planted rice soon after. In the last ten years the rains have often arrived in the middle of June, and the planting has moved with them.",
+        "Two wells in the same barangay used to last until May. Now they run low by March. The barangay health worker says the families have started to store water in drums during the afternoon rain.",
+        "The farmers do not use the words carbon dioxide or temperature anomaly. They describe what they see. When their account is placed beside the Mauna Loa record and the satellite images, the local story and the global record agree: the air is warmer, the rains are less predictable, and the water is harder to keep.",
+        "Scientists call this pattern climate change. The barangay calls it a harder season. Both are describing the same system."
+      ],
+      "mediaId": "arctic-ice-shrinks"
+    },
+    "guidedActivity": {
+      "title": "Guided Activity: Read the Record, Then Answer",
+      "steps": [
+        "Read the carbon dioxide table in section 1. Find the value for 1960 and write it on the line.",
+        "Find the value for 2020 and write it beside the first value.",
+        "Subtract the smaller value from the larger value. Show your subtraction.",
+        "Look at the temperature table. Write the decade with the highest anomaly.",
+        "Write one sentence that compares the carbon dioxide record with the temperature record.",
+        "Choose one action from the pledge list and write why it lowers carbon dioxide."
+      ],
+      "answerLineCount": 14
+    },
+    "whatsMore": {
+      "title": "What's More: Practise on Your Own",
+      "items": [
+        "A table shows 320 ppm in 1965 and 400 ppm in 2015. Compute the change.",
+        "A table shows an anomaly of 0.20 in one decade and 0.80 in the next. Which decade was warmer, and by how much?",
+        "Write two sentences explaining why a single cold day does not disprove global warming.",
+        "List two actions in your house that use electricity, and one way to use less of it."
+      ]
+    },
+    "assessment": [
+      {
+        "id": "K1",
+        "objectiveIndex": 0,
+        "stimulusBased": false,
+        "stem": "Which of these is evidence that the Earth is warming?",
+        "options": [
+          {
+            "id": "o2",
+            "text": "A one-day typhoon"
+          },
+          {
+            "id": "o1",
+            "text": "One hot afternoon"
+          },
+          {
+            "id": "o4",
+            "text": "A cold night in January"
+          },
+          {
+            "id": "o3",
+            "text": "A temperature record that rises over many decades"
+          }
+        ],
+        "answerId": "o3"
+      },
+      {
+        "id": "K2",
+        "objectiveIndex": 1,
+        "stimulusBased": true,
+        "stimulus": {
+          "text": "The carbon dioxide value was 317 ppm in 1960 and 414 ppm in 2020."
+        },
+        "stem": "By how much did the value rise?",
+        "options": [
+          {
+            "id": "o1",
+            "text": "97 ppm"
+          },
+          {
+            "id": "o3",
+            "text": "317 ppm"
+          },
+          {
+            "id": "o2",
+            "text": "414 ppm"
+          },
+          {
+            "id": "o4",
+            "text": "731 ppm"
+          }
+        ],
+        "answerId": "o1"
+      },
+      {
+        "id": "K3",
+        "objectiveIndex": 2,
+        "stimulusBased": false,
+        "stem": "Which action can you do at home this week to lower carbon dioxide emissions?",
+        "options": [
+          {
+            "id": "o2",
+            "text": "Think about the environment"
+          },
+          {
+            "id": "o4",
+            "text": "Wait for the government to act"
+          },
+          {
+            "id": "o3",
+            "text": "Tell other people to save the Earth"
+          },
+          {
+            "id": "o1",
+            "text": "Unplug the rice cooker after lunch each day"
+          }
+        ],
+        "answerId": "o1"
+      }
+    ],
+    "answerKey": [
+      {
+        "id": "K1",
+        "answerId": "o3"
+      },
+      {
+        "id": "K2",
+        "answerId": "o1"
+      },
+      {
+        "id": "K3",
+        "answerId": "o1"
+      }
+    ],
+    "references": [
+      {
+        "title": "Evidence: How Do We Know Climate Change Is Real?",
+        "publisher": "NASA Global Climate Change",
+        "url": "https://climate.nasa.gov/evidence/",
+        "accessed": "2026-11-25"
+      },
+      {
+        "title": "Trends in Atmospheric Carbon Dioxide, Mauna Loa",
+        "publisher": "NOAA Global Monitoring Laboratory",
+        "url": "https://gml.noaa.gov/ccgg/trends/",
+        "accessed": "2026-11-25"
+      }
+    ]
+  },
+  "deck": {
+    "slides": [
+      {
+        "id": "title",
+        "section": "title",
+        "title": "Evidence of Global Warming and Climate Change",
+        "bullets": [
+          "Science 10",
+          "2nd term",
+          "Grade 10"
+        ],
+        "mediaId": "arctic-mosaic",
+        "speakerNotes": "Welcome the class. Say that today they will read four records and decide for themselves whether the Earth is warming.",
+        "tracesTo": "Preliminary Activities",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "objectives",
+        "section": "objectives",
+        "title": "What we will be able to do",
+        "bullets": [
+          "Name three kinds of evidence that the Earth is warming.",
+          "Read a carbon dioxide table and a temperature table.",
+          "Write one measurable pledge that lowers carbon dioxide."
+        ],
+        "speakerNotes": "Read each objective aloud. Tell learners that the assessment at the end matches these three.",
+        "tracesTo": "Preliminary Activities",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "agenda",
+        "section": "agenda",
+        "title": "Our route today",
+        "bullets": [
+          "Recall",
+          "Two claims",
+          "Four group records",
+          "Report and connect",
+          "Pledge",
+          "Short check"
+        ],
+        "agendaLinks": [
+          {
+            "label": "Recall",
+            "targetSlideId": "recap"
+          },
+          {
+            "label": "Two claims",
+            "targetSlideId": "engage"
+          },
+          {
+            "label": "Four group records",
+            "targetSlideId": "explore-1"
+          },
+          {
+            "label": "Report and connect",
+            "targetSlideId": "explain-1"
+          },
+          {
+            "label": "Pledge",
+            "targetSlideId": "elaborate"
+          },
+          {
+            "label": "Short check",
+            "targetSlideId": "evaluate"
+          }
+        ],
+        "speakerNotes": "Every item is a link. Use the back button on each section slide to return here.",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "mood",
+        "section": "mood",
+        "title": "Emotional weather check",
+        "bullets": [
+          "Sunny",
+          "Partly cloudy",
+          "Rainy"
+        ],
+        "speakerNotes": "Ask learners to point to the symbol that matches how they feel. Accept every answer without asking for a reason.",
+        "tracesTo": "Preliminary Activities",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "recap",
+        "section": "recap",
+        "title": "Last meeting: heat moves and the air holds it",
+        "bullets": [
+          "Heat moves from hot to cold.",
+          "The atmosphere slows the escape of heat.",
+          "Carbon dioxide is part of that atmosphere."
+        ],
+        "speakerNotes": "Ask two learners to restate the previous lesson in one sentence each.",
+        "tracesTo": "Elicit",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "engage",
+        "section": "engage",
+        "title": "Two claims: which one is stronger?",
+        "bullets": [
+          "A: The Earth is warming because today is hot.",
+          "B: The Earth is warming because records rise over decades.",
+          "Decide with your seatmate in one minute."
+        ],
+        "mediaId": "arctic-ice-shrinks",
+        "speakerNotes": "Open in Hiligaynon: Sang bata pa ako, malamig gid ang hangin kon Disyembre. Ask what learners notice now.",
+        "tracesTo": "Engage",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "explore-1",
+        "section": "explore",
+        "title": "Group 1: Carbon dioxide record",
+        "bullets": [
+          "Read the table",
+          "Find the change from 1960 to 2020",
+          "Say whether the rise is steady or faster"
+        ],
+        "tableBlock": {
+          "kind": "table",
+          "headers": [
+            "Year",
+            "Carbon dioxide (ppm)"
+          ],
+          "rows": [
+            [
+              "1960",
+              "317"
+            ],
+            [
+              "1980",
+              "339"
+            ],
+            [
+              "2000",
+              "369"
+            ],
+            [
+              "2020",
+              "414"
+            ]
+          ],
+          "widthsIn": [
+            1.1,
+            1.9
+          ],
+          "headerFill": "FFF2CC",
+          "headerTextWhite": false,
+          "fontSizePt": 9,
+          "firstColBold": true,
+          "caption": "Atmospheric carbon dioxide at Mauna Loa, selected years (NOAA Global Monitoring Laboratory).",
+          "renderAs": "table"
+        },
+        "speakerNotes": "Twelve minutes for all groups. Group 1 has the longest record and should finish first.",
+        "groupIndex": 0,
+        "tracesTo": "Explore",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "explore-2",
+        "section": "explore",
+        "title": "Group 2: Temperature record",
+        "bullets": [
+          "Read the anomaly by decade",
+          "Compare the 1980s with the 2010s",
+          "Name the warmest decade"
+        ],
+        "tableBlock": {
+          "kind": "table",
+          "headers": [
+            "Decade",
+            "Anomaly (°C)"
+          ],
+          "rows": [
+            [
+              "1960 to 1969",
+              "0.03 below average"
+            ],
+            [
+              "1980 to 1989",
+              "0.19 above average"
+            ],
+            [
+              "2000 to 2009",
+              "0.61 above average"
+            ],
+            [
+              "2010 to 2019",
+              "0.95 above average"
+            ]
+          ],
+          "widthsIn": [
+            1.2,
+            1.7
+          ],
+          "headerFill": "FFF2CC",
+          "headerTextWhite": false,
+          "fontSizePt": 9,
+          "firstColBold": true,
+          "caption": "Global average surface temperature anomaly by decade (NASA GISS, as reported by NOAA Climate.gov).",
+          "renderAs": "table"
+        },
+        "speakerNotes": "Watch for learners who read \"0.03 below\" as a positive number. Ask them to say the words aloud.",
+        "groupIndex": 1,
+        "tracesTo": "Explore",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "explore-3",
+        "section": "explore",
+        "title": "Group 3: Ice record",
+        "bullets": [
+          "Identify the white area",
+          "Describe the change",
+          "Connect it to the temperature record"
+        ],
+        "mediaId": "arctic-ice-comparison",
+        "speakerNotes": "Ask the presenter to point to the ice edge on the image, not just describe it.",
+        "groupIndex": 2,
+        "tracesTo": "Explore",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "explore-4",
+        "section": "explore",
+        "title": "Group 4: Barangay record",
+        "bullets": [
+          "Rains arrive later",
+          "April heat is stronger",
+          "Two wells run low earlier"
+        ],
+        "speakerNotes": "This group works with words, not numbers. Ask them to quote one number from another group to support their answer.",
+        "groupIndex": 3,
+        "tracesTo": "Explore",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "explain-1",
+        "section": "explain",
+        "title": "One system, three instruments",
+        "bullets": [
+          "Carbon dioxide rises.",
+          "Temperature rises.",
+          "Sea ice shrinks.",
+          "Different instruments, same direction."
+        ],
+        "speakerNotes": "Ask: why does agreement between different instruments matter? Draw out that one broken instrument could be wrong, but three cannot agree by accident.",
+        "tracesTo": "Explain",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "explain-2",
+        "section": "explain",
+        "title": "Why carbon dioxide matters",
+        "bullets": [
+          "It lets sunlight in.",
+          "It slows heat leaving.",
+          "More of it means more heat held."
+        ],
+        "speakerNotes": "Use the blanket comparison. Ask learners to explain the blanket in their own words.",
+        "tracesTo": "Explain",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "elaborate",
+        "section": "elaborate",
+        "title": "Your pledge must be measurable",
+        "bullets": [
+          "\"I will save electricity\" is a wish.",
+          "\"I will unplug the rice cooker after lunch\" is a pledge.",
+          "Post it on the board. We check three next week."
+        ],
+        "speakerNotes": "Mention that some families plant bamboo along creek banks to hold the soil and cool the water. Ask learners to ask their parents why.",
+        "tracesTo": "Elaborate",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "evaluate",
+        "section": "evaluate",
+        "title": "Short check: five items",
+        "bullets": [
+          "Quarter sheet of paper",
+          "Eight minutes",
+          "Work alone",
+          "Write the letter only"
+        ],
+        "speakerNotes": "Read items 1 and 2 aloud for learners who need it. Collect the papers.",
+        "tracesTo": "Evaluate",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "answer",
+        "section": "answer",
+        "title": "Answer key",
+        "bullets": [
+          "E1: A",
+          "E2: C",
+          "E3: B",
+          "E4: A",
+          "E5: D"
+        ],
+        "speakerNotes": "Reveal only after all papers are collected. Reteach the two most missed items next meeting.",
+        "tracesTo": "Evaluate",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "extend",
+        "section": "extend",
+        "title": "Assignment",
+        "bullets": [
+          "Ask one older person what the weather was like when they were your age.",
+          "Write three sentences about what they remember.",
+          "We will compare it with the Mauna Loa record."
+        ],
+        "speakerNotes": "Accept the assignment in Hiligaynon or English, as long as the meaning is clear.",
+        "tracesTo": "Extend",
+        "showBackToAgenda": true
+      },
+      {
+        "id": "closing",
+        "section": "closing",
+        "title": "Sources",
+        "bullets": [
+          "NASA Global Climate Change, Evidence",
+          "NOAA Global Monitoring Laboratory, Mauna Loa CO2",
+          "Scripps Institution of Oceanography, The Keeling Curve",
+          "IPCC AR6, Summary for Policymakers"
+        ],
+        "speakerNotes": "Tell learners where each number in the lesson came from. Every claim in the plan traces to one of these.",
+        "tracesTo": "Extend",
+        "showBackToAgenda": true
+      }
+    ],
+    "agendaSlideId": "agenda"
+  },
+  "provenance": {
+    "generatedAt": "2026-11-25T09:30:00+08:00",
+    "model": "golden-fixture",
+    "pipelineVersion": "1.2.0"
+  }
+}

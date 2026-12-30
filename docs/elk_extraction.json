@@ -1,0 +1,2755 @@
+{
+ "sections": [
+  {
+   "w": 8.268,
+   "h": 11.693,
+   "top": 0.65,
+   "bottom": 0.65,
+   "left": 0.78,
+   "right": 0.78,
+   "header_dist": 0.5,
+   "footer_dist": 0.5,
+   "orient": "PORTRAIT (0)"
+  }
+ ],
+ "headers_footers": [
+  {
+   "header": [
+    "",
+    "Department of Education",
+    "DIVISION OF NEGROS OCCIDENTAL",
+    "Emergency Learning Kit",
+    "",
+    ""
+   ],
+   "footer": [],
+   "linked_h": false,
+   "linked_f": false
+  }
+ ],
+ "outline": [
+  {
+   "style": "Normal",
+   "text": "EMERGENCY LEARNING KIT",
+   "runs": [
+    {
+     "t": "EMERGENCY LEARNING KIT",
+     "sz": 15.0,
+     "c": "1F4E79",
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": "CENTER (1)"
+  },
+  {
+   "style": "Heading 1",
+   "text": "Learning Competency",
+   "runs": [
+    {
+     "t": "Learning Competency",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Apply CSS typography properties and web-font techniques to create readable, accessible, and visually consistent webpage text across different devices and operating systems.",
+   "runs": [
+    {
+     "t": "Apply CSS typography properties and web-font techniques to create readable, accessible, and visually consistent webpage text across different devices and operating systems.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 1",
+   "text": "What I Need to Know",
+   "runs": [
+    {
+     "t": "What I Need to Know",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "After completing this learning toolkit, learners should be able to:",
+   "runs": [
+    {
+     "t": "After completing this learning toolkit, learners should be able to:",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  Explain font stacks, web-safe fonts, and font-family fallbacks.",
+   "runs": [
+    {
+     "t": "•  Explain font stacks, web-safe fonts, and font-family fallbacks.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  Configure CSS font-family rules using appropriate generic fallbacks such as sans-serif.",
+   "runs": [
+    {
+     "t": "•  Configure CSS font-family rules using appropriate generic fallbacks such as sans-serif.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  Differentiate fixed pixel units (px) from relative root units (rem), and use rem for scalable text.",
+   "runs": [
+    {
+     "t": "•  Differentiate fixed pixel units (px) from relative root units (rem), and use rem for scalable text.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  Identify and apply text-align, line-height, and letter-spacing to improve readability.",
+   "runs": [
+    {
+     "t": "•  Identify and apply text-align, line-height, and letter-spacing to improve readability.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  Make thoughtful typography choices that support accessibility, readability, and a webpage’s visual identity.",
+   "runs": [
+    {
+     "t": "•  Make thoughtful typography choices that support accessibility, readability, and a webpage’s visual identity.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 1",
+   "text": "CSS TYPOGRAPHY: FONT FAMILY & FALLBACKS",
+   "runs": [
+    {
+     "t": "CSS TYPOGRAPHY: FONT FAMILY & FALLBACKS",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "Learning Objectives (KSA)",
+   "runs": [
+    {
+     "t": "Learning Objectives (KSA)",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "What Is CSS Typography?",
+   "runs": [
+    {
+     "t": "What Is CSS Typography?",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Typography is the way text is arranged and presented on a webpage. It includes the choice of typeface, size, weight, spacing, and alignment. Good typography helps readers understand information, find important details, and navigate a page comfortably.",
+   "runs": [
+    {
+     "t": "Typography is the way text is arranged and presented on a webpage. It includes the choice of typeface, size, weight, spacing, and alignment. Good typography helps readers understand information, find important details, and navigate a page comfortably.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "1. The font-family Property",
+   "runs": [
+    {
+     "t": "1. The font-family Property",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The CSS font-family property specifies the typeface used to display text. A font-family declaration can contain several font names. The browser checks the list from left to right and uses the first available font.",
+   "runs": [
+    {
+     "t": "The CSS font-family property specifies the typeface used to display text. A font-family declaration can contain several font names. The browser checks the list from left to right and uses the first available font.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "body {",
+   "runs": [
+    {
+     "t": "body {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-family: Arial, Helvetica, sans-serif;",
+   "runs": [
+    {
+     "t": "  font-family: Arial, Helvetica, sans-serif;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "In this example, the browser tries Arial first. If Arial is unavailable, it tries Helvetica. If neither is installed, the browser uses an available sans-serif font.",
+   "runs": [
+    {
+     "t": "In this example, the browser tries Arial first. If Arial is unavailable, it tries Helvetica. If neither is installed, the browser uses an available sans-serif font.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "2. Web-Safe Fonts and Generic Font Families",
+   "runs": [
+    {
+     "t": "2. Web-Safe Fonts and Generic Font Families",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Web-safe fonts are fonts commonly available on many computers and operating systems. They can make a design more predictable, but no single font is guaranteed to be installed on every device. A generic family at the end of the stack gives the browser a suitable fallback.",
+   "runs": [
+    {
+     "t": "Web-safe fonts are fonts commonly available on many computers and operating systems. They can make a design more predictable, but no single font is guaranteed to be installed on every device. A generic family at the end of the stack gives the browser a suitable fallback.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "3. Building a Font Stack",
+   "runs": [
+    {
+     "t": "3. Building a Font Stack",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A font stack is an ordered list of preferred fonts separated by commas. Use quotation marks around a font name when it contains spaces. Always finish with a generic family.",
+   "runs": [
+    {
+     "t": "A font stack is an ordered list of preferred fonts separated by commas. Use quotation marks around a font name when it contains spaces. Always finish with a generic family.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "h1 {",
+   "runs": [
+    {
+     "t": "h1 {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-family: \"Trebuchet MS\", Arial, sans-serif;",
+   "runs": [
+    {
+     "t": "  font-family: \"Trebuchet MS\", Arial, sans-serif;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "p {",
+   "runs": [
+    {
+     "t": "p {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-family: Georgia, \"Times New Roman\", serif;",
+   "runs": [
+    {
+     "t": "  font-family: Georgia, \"Times New Roman\", serif;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The heading prefers Trebuchet MS, then Arial, and finally any available sans-serif font. Paragraphs prefer Georgia, then Times New Roman, and finally a serif font.",
+   "runs": [
+    {
+     "t": "The heading prefers Trebuchet MS, then Arial, and finally any available sans-serif font. Paragraphs prefer Georgia, then Times New Roman, and finally a serif font.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "Guided Activity 1: Choose a Readable Font Stack",
+   "runs": [
+    {
+     "t": "Guided Activity 1: Choose a Readable Font Stack",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Situation: You are designing a school information webpage. Headings should look clean and modern, while the body paragraphs should be comfortable to read.",
+   "runs": [
+    {
+     "t": "Situation: You are designing a school information webpage. Headings should look clean and modern, while the body paragraphs should be comfortable to read.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Write a font-family rule for h1 that prefers Arial, then Helvetica, and ends with sans-serif.",
+   "runs": [
+    {
+     "t": "Write a font-family rule for h1 that prefers Arial, then Helvetica, and ends with sans-serif.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Write a font-family rule for p that prefers Georgia, then Times New Roman, and ends with serif.",
+   "runs": [
+    {
+     "t": "Write a font-family rule for p that prefers Georgia, then Times New Roman, and ends with serif.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Explain why a generic family should be included at the end of each stack.",
+   "runs": [
+    {
+     "t": "Explain why a generic family should be included at the end of each stack.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Compare the appearance of a serif and sans-serif typeface. Which would you choose for long body text, and why?",
+   "runs": [
+    {
+     "t": "Compare the appearance of a serif and sans-serif typeface. Which would you choose for long body text, and why?",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "What’s More",
+   "runs": [
+    {
+     "t": "What’s More ",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Complete the statements.",
+   "runs": [
+    {
+     "t": "Complete the statements.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The CSS property used to specify a typeface is __________.",
+   "runs": [
+    {
+     "t": "The CSS property used to specify a typeface is __________.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A list of preferred fonts in order is called a font __________.",
+   "runs": [
+    {
+     "t": "A list of preferred fonts in order is called a font __________.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The generic family commonly used for clean, unadorned letterforms is __________.",
+   "runs": [
+    {
+     "t": "The generic family commonly used for clean, unadorned letterforms is __________.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "Assessment",
+   "runs": [
+    {
+     "t": "Assessment ",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "What is the difference between a specific font name and a generic font family?",
+   "runs": [
+    {
+     "t": "What is the difference between a specific font name and a generic font family?",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Write a valid font-family declaration that prefers Verdana, then Arial, and then sans-serif.",
+   "runs": [
+    {
+     "t": "Write a valid font-family declaration that prefers Verdana, then Arial, and then sans-serif.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 1",
+   "text": "TEXT SIZING: PIXELS VS. RELATIVE UNITS (px, rem)",
+   "runs": [
+    {
+     "t": "TEXT SIZING: PIXELS VS. RELATIVE UNITS (px, rem)",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "Learning Objectives (KSA)",
+   "runs": [
+    {
+     "t": "Learning Objectives (KSA)",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "1. Why Text Size Matters",
+   "runs": [
+    {
+     "t": "1. Why Text Size Matters",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Text must be large enough to read and should remain usable when a visitor changes browser or device text settings. CSS offers different units for setting font size. Two commonly used units are pixels (px) and root ems (rem).",
+   "runs": [
+    {
+     "t": "Text must be large enough to read and should remain usable when a visitor changes browser or device text settings. CSS offers different units for setting font size. Two commonly used units are pixels (px) and root ems (rem).",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "2. Pixels (px)",
+   "runs": [
+    {
+     "t": "2. Pixels (px)",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A pixel is a fixed CSS length unit. A declaration such as font-size: 16px sets the text size to 16 CSS pixels. Pixel values are straightforward, but a design that relies only on fixed values may be less flexible when users need to enlarge text.",
+   "runs": [
+    {
+     "t": "A pixel is a fixed CSS length unit. A declaration such as font-size: 16px sets the text size to 16 CSS pixels. Pixel values are straightforward, but a design that relies only on fixed values may be less flexible when users need to enlarge text.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "p {",
+   "runs": [
+    {
+     "t": "p {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-size: 16px;",
+   "runs": [
+    {
+     "t": "  font-size: 16px;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "3. Root ems (rem)",
+   "runs": [
+    {
+     "t": "3. Root ems (rem)",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The rem unit is relative to the font size of the root HTML element (html). For example, if the root font size is 16px, then 1rem equals 16px, 1.25rem equals 20px, and 2rem equals 32px. If the root size changes, rem-based sizes scale proportionally.",
+   "runs": [
+    {
+     "t": "The rem unit is relative to the font size of the root HTML element (html). For example, if the root font size is 16px, then 1rem equals 16px, 1.25rem equals 20px, and 2rem equals 32px. If the root size changes, rem-based sizes scale proportionally.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "html {",
+   "runs": [
+    {
+     "t": "html {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-size: 100%; /* commonly 16px in many browser defaults */",
+   "runs": [
+    {
+     "t": "  font-size: 100%; /* commonly 16px in many browser defaults */",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "body {",
+   "runs": [
+    {
+     "t": "body {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-size: 1rem;",
+   "runs": [
+    {
+     "t": "  font-size: 1rem;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "h1 {",
+   "runs": [
+    {
+     "t": "h1 {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-size: 2rem;",
+   "runs": [
+    {
+     "t": "  font-size: 2rem;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "small {",
+   "runs": [
+    {
+     "t": "small {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-size: 0.875rem;",
+   "runs": [
+    {
+     "t": "  font-size: 0.875rem;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The 16px equivalence is a common default example, not a guarantee for every user or browser configuration. Using rem supports proportional sizing and respects the root font-size setting.",
+   "runs": [
+    {
+     "t": "The 16px equivalence is a common default example, not a guarantee for every user or browser configuration. Using rem supports proportional sizing and respects the root font-size setting.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "4. px and rem Compared",
+   "runs": [
+    {
+     "t": "4. px and rem Compared",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "Guided Activity 2: Convert and Scale Text",
+   "runs": [
+    {
+     "t": "Guided Activity 2: Convert and Scale Text",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Assume the root font size is 16px for this activity.",
+   "runs": [
+    {
+     "t": "Assume the root font size is 16px for this activity.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Complete: 1rem = _____ px; 1.5rem = _____ px; 2rem = _____ px.",
+   "runs": [
+    {
+     "t": "Complete: 1rem = _____ px; 1.5rem = _____ px; 2rem = _____ px.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Convert 24px into rem.",
+   "runs": [
+    {
+     "t": "Convert 24px into rem.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Write CSS that sets paragraph text to 1rem and an h1 heading to 2rem.",
+   "runs": [
+    {
+     "t": "Write CSS that sets paragraph text to 1rem and an h1 heading to 2rem.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Explain what happens to a 1.5rem heading if the root font size is increased.",
+   "runs": [
+    {
+     "t": "Explain what happens to a 1.5rem heading if the root font size is increased.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Identify one reason why scalable text is important for users.",
+   "runs": [
+    {
+     "t": "Identify one reason why scalable text is important for users.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "What’s More",
+   "runs": [
+    {
+     "t": "What’s More ",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Choose the best answer.",
+   "runs": [
+    {
+     "t": "Choose the best answer.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Which unit is relative to the root element’s font size? (A) px  (B) rem  (C) cm  (D) pt",
+   "runs": [
+    {
+     "t": "Which unit is relative to the root element’s font size? (A) px  (B) rem  (C) cm  (D) pt",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "If the root font size is 16px, what is 1.25rem? (A) 12px  (B) 16px  (C) 20px  (D) 25px",
+   "runs": [
+    {
+     "t": "If the root font size is 16px, what is 1.25rem? (A) 12px  (B) 16px  (C) 20px  (D) 25px",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Which declaration uses a relative font-size unit? (A) font-size: 18px; (B) font-size: 1.125rem; (C) font-size: 18pt; (D) font-size: 2cm;",
+   "runs": [
+    {
+     "t": "Which declaration uses a relative font-size unit? (A) font-size: 18px; (B) font-size: 1.125rem; (C) font-size: 18pt; (D) font-size: 2cm;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "Assessment",
+   "runs": [
+    {
+     "t": "Assessment ",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Differentiate px and rem in your own words.",
+   "runs": [
+    {
+     "t": "Differentiate px and rem in your own words.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "If the root font size is 16px, calculate the pixel equivalent of 0.75rem, 1.5rem, and 2.25rem.",
+   "runs": [
+    {
+     "t": "If the root font size is 16px, calculate the pixel equivalent of 0.75rem, 1.5rem, and 2.25rem.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 1",
+   "text": "TEXT ALIGNMENT, LINE HEIGHT & SPACING",
+   "runs": [
+    {
+     "t": "TEXT ALIGNMENT, LINE HEIGHT & SPACING",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "Learning Objectives (KSA)",
+   "runs": [
+    {
+     "t": "Learning Objectives (KSA)",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "1. text-align",
+   "runs": [
+    {
+     "t": "1. text-align",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The text-align property controls the horizontal alignment of inline content inside a block element. Common values are left, right, center, and justify. Choose alignment based on the type of content and reading direction. Left alignment is commonly comfortable for English paragraphs; centered alignment is often more suitable for short headings than long paragraphs.",
+   "runs": [
+    {
+     "t": "The text-align property controls the horizontal alignment of inline content inside a block element. Common values are left, right, center, and justify. Choose alignment based on the type of content and reading direction. Left alignment is commonly comfortable for English paragraphs; centered alignment is often more suitable for short headings than long paragraphs.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "h1 {",
+   "runs": [
+    {
+     "t": "h1 {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "text-align: center;",
+   "runs": [
+    {
+     "t": "  text-align: center;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "p {",
+   "runs": [
+    {
+     "t": "p {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "text-align: left;",
+   "runs": [
+    {
+     "t": "  text-align: left;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "2. line-height",
+   "runs": [
+    {
+     "t": "2. line-height",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The line-height property controls the distance between lines of text. A value without a unit, such as 1.5, is a multiplier of the element’s font size. Adequate line height prevents lines from appearing crowded and supports comfortable reading.",
+   "runs": [
+    {
+     "t": "The line-height property controls the distance between lines of text. A value without a unit, such as 1.5, is a multiplier of the element’s font size. Adequate line height prevents lines from appearing crowded and supports comfortable reading.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "p {",
+   "runs": [
+    {
+     "t": "p {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "font-size: 1rem;",
+   "runs": [
+    {
+     "t": "  font-size: 1rem;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "line-height: 1.6;",
+   "runs": [
+    {
+     "t": "  line-height: 1.6;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "3. letter-spacing",
+   "runs": [
+    {
+     "t": "3. letter-spacing",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The letter-spacing property adjusts the space between characters. It can be useful for short headings or labels, but excessive spacing can make words harder to recognize. Values may be positive or negative and are commonly expressed in em or px.",
+   "runs": [
+    {
+     "t": "The letter-spacing property adjusts the space between characters. It can be useful for short headings or labels, but excessive spacing can make words harder to recognize. Values may be positive or negative and are commonly expressed in em or px.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "h2 {",
+   "runs": [
+    {
+     "t": "h2 {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "letter-spacing: 0.04em;",
+   "runs": [
+    {
+     "t": "  letter-spacing: 0.04em;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": ".label {",
+   "runs": [
+    {
+     "t": ".label {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "letter-spacing: 1px;",
+   "runs": [
+    {
+     "t": "  letter-spacing: 1px;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "4. Combining the Properties",
+   "runs": [
+    {
+     "t": "4. Combining the Properties",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "h1 {",
+   "runs": [
+    {
+     "t": "h1 {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "text-align: center;",
+   "runs": [
+    {
+     "t": "  text-align: center;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "letter-spacing: 0.03em;",
+   "runs": [
+    {
+     "t": "  letter-spacing: 0.03em;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "p {",
+   "runs": [
+    {
+     "t": "p {",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "text-align: left;",
+   "runs": [
+    {
+     "t": "  text-align: left;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "line-height: 1.6;",
+   "runs": [
+    {
+     "t": "  line-height: 1.6;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "letter-spacing: 0.01em;",
+   "runs": [
+    {
+     "t": "  letter-spacing: 0.01em;",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Code Block",
+   "text": "}",
+   "runs": [
+    {
+     "t": "}",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Good typography is a balance. Avoid applying centered or justified alignment automatically to every paragraph. Check the page at different screen widths and make sure spacing does not interfere with reading.",
+   "runs": [
+    {
+     "t": "Good typography is a balance. Avoid applying centered or justified alignment automatically to every paragraph. Check the page at different screen widths and make sure spacing does not interfere with reading.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "What’s More",
+   "runs": [
+    {
+     "t": "What’s More ",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Match each CSS property with its main purpose.",
+   "runs": [
+    {
+     "t": "Match each CSS property with its main purpose.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 2",
+   "text": "Assessment",
+   "runs": [
+    {
+     "t": "Assessment ",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Write a CSS rule that centers an h1, gives paragraphs a line-height of 1.6, and adds 0.02em letter spacing to h2 elements.",
+   "runs": [
+    {
+     "t": "Write a CSS rule that centers an h1, gives paragraphs a line-height of 1.6, and adds 0.02em letter spacing to h2 elements.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A webpage uses justified alignment and very tight line spacing for long paragraphs. Identify two possible readability problems and suggest improvements.",
+   "runs": [
+    {
+     "t": "A webpage uses justified alignment and very tight line spacing for long paragraphs. Identify two possible readability problems and suggest improvements.",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 1",
+   "text": "SUMMATIVE ASSESSMENT",
+   "runs": [
+    {
+     "t": "SUMMATIVE ASSESSMENT",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "Directions: Choose the best answer.",
+   "runs": [
+    {
+     "t": "Directions: Choose the best answer",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": ".",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "1. Which CSS property specifies the typeface used for text?",
+   "runs": [
+    {
+     "t": "1. Which CSS property specifies the typeface used for text?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. font-style   B. font-family   C. text-align   D. line-height",
+   "runs": [
+    {
+     "t": "A. font-style   B. font-family   C. text-align   D. line-height",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "2. What is a font stack?",
+   "runs": [
+    {
+     "t": "2. What is a font stack?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. A list of font alternatives in order   B. A font color   C. A paragraph spacing rule   D. An image collection",
+   "runs": [
+    {
+     "t": "A. A list of font alternatives in order   B. A font color   C. A paragraph spacing rule   D. An image collection",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "3. Which generic family is commonly used for clean, unadorned letterforms?",
+   "runs": [
+    {
+     "t": "3. Which generic family is commonly used for clean, unadorned letterforms?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. serif   B. cursive   C. sans-serif   D. fantasy",
+   "runs": [
+    {
+     "t": "A. serif   B. cursive   C. sans-serif   D. fantasy",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "4. Why should a font stack end with a generic family?",
+   "runs": [
+    {
+     "t": "4. Why should a font stack end with a generic family?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. To change text color   B. To provide a fallback category   C. To center text   D. To remove font size",
+   "runs": [
+    {
+     "t": "A. To change text color   B. To provide a fallback category   C. To center text   D. To remove font size",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "5. Which statement about px is correct?",
+   "runs": [
+    {
+     "t": "5. Which statement about px is correct?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. It is relative to the root font size   B. It is a fixed CSS length value   C. It imports fonts   D. It sets line spacing",
+   "runs": [
+    {
+     "t": "A. It is relative to the root font size   B. It is a fixed CSS length value   C. It imports fonts   D. It sets line spacing",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "6. If the root font size is 16px, what is 1.5rem?",
+   "runs": [
+    {
+     "t": "6. If the root font size is 16px, what is 1.5rem?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. 8px   B. 16px   C. 24px   D. 32px",
+   "runs": [
+    {
+     "t": "A. 8px   B. 16px   C. 24px   D. 32px",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "7. Which unit is relative to the root element’s font size?",
+   "runs": [
+    {
+     "t": "7. Which unit is relative to the root element’s font size?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. px   B. rem   C. cm   D. pt",
+   "runs": [
+    {
+     "t": "A. px   B. rem   C. cm   D. pt",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "8. Which property controls horizontal text alignment?",
+   "runs": [
+    {
+     "t": "8. Which property controls horizontal text alignment?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. text-align   B. letter-spacing   C. font-family   D. line-height",
+   "runs": [
+    {
+     "t": "A. text-align   B. letter-spacing   C. font-family   D. line-height",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "9. Which property controls the distance between lines of text?",
+   "runs": [
+    {
+     "t": "9. Which property controls the distance between lines of text?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. font-weight   B. line-height   C. text-align   D. font-family",
+   "runs": [
+    {
+     "t": "A. font-weight   B. line-height   C. text-align   D. font-family",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "10. Which property adjusts the spacing between characters?",
+   "runs": [
+    {
+     "t": "10. Which property adjusts the spacing between characters?",
+     "sz": null,
+     "c": null,
+     "b": true,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "A. letter-spacing   B. line-height   C. font-size   D. text-decoration",
+   "runs": [
+    {
+     "t": "A. letter-spacing   B. line-height   C. font-size   D. text-decoration",
+     "sz": null,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Heading 1",
+   "text": "References",
+   "runs": [
+    {
+     "t": "References",
+     "sz": 14.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "The following references support the CSS concepts and implementation examples in this learning kit. Access dates and specific font-family availability may change; consult the current documentation when working online.",
+   "runs": [
+    {
+     "t": "The following references support the CSS concepts and implementation examples in this learning kit. Access dates and specific font-family availability may change; consult the current documentation when working online.",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  MDN Web Docs. CSS font-family.\nhttps://developer.mozilla.org/en-US/docs/Web/CSS/font-family",
+   "runs": [
+    {
+     "t": "•  ",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": "MDN Web Docs. CSS font-family.",
+     "sz": 9.0,
+     "c": null,
+     "b": true,
+     "f": null
+    },
+    {
+     "t": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-family",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  MDN Web Docs. CSS length units.\nhttps://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units",
+   "runs": [
+    {
+     "t": "•  ",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": "MDN Web Docs. CSS length units.",
+     "sz": 9.0,
+     "c": null,
+     "b": true,
+     "f": null
+    },
+    {
+     "t": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  MDN Web Docs. font-size.\nhttps://developer.mozilla.org/en-US/docs/Web/CSS/font-size",
+   "runs": [
+    {
+     "t": "•  ",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": "MDN Web Docs. font-size.",
+     "sz": 9.0,
+     "c": null,
+     "b": true,
+     "f": null
+    },
+    {
+     "t": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-size",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  MDN Web Docs. text-align.\nhttps://developer.mozilla.org/en-US/docs/Web/CSS/text-align",
+   "runs": [
+    {
+     "t": "•  ",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": "MDN Web Docs. text-align.",
+     "sz": 9.0,
+     "c": null,
+     "b": true,
+     "f": null
+    },
+    {
+     "t": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-align",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  MDN Web Docs. line-height.\nhttps://developer.mozilla.org/en-US/docs/Web/CSS/line-height",
+   "runs": [
+    {
+     "t": "•  ",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": "MDN Web Docs. line-height.",
+     "sz": 9.0,
+     "c": null,
+     "b": true,
+     "f": null
+    },
+    {
+     "t": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  MDN Web Docs. letter-spacing.\nhttps://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing",
+   "runs": [
+    {
+     "t": "•  ",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": "MDN Web Docs. letter-spacing.",
+     "sz": 9.0,
+     "c": null,
+     "b": true,
+     "f": null
+    },
+    {
+     "t": "https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  Google Fonts. Frequently Asked Questions and developer documentation.\nhttps://developers.google.com/fonts/docs/getting_started",
+   "runs": [
+    {
+     "t": "•  ",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": "Google Fonts. Frequently Asked Questions and developer documentation.",
+     "sz": 9.0,
+     "c": null,
+     "b": true,
+     "f": null
+    },
+    {
+     "t": "https://developers.google.com/fonts/docs/getting_started",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  },
+  {
+   "style": "Normal",
+   "text": "•  Google Fonts. Browse and select font families.\nhttps://fonts.google.com/",
+   "runs": [
+    {
+     "t": "•  ",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    },
+    {
+     "t": "Google Fonts. Browse and select font families.",
+     "sz": 9.0,
+     "c": null,
+     "b": true,
+     "f": null
+    },
+    {
+     "t": "https://fonts.google.com/",
+     "sz": 9.0,
+     "c": null,
+     "b": null,
+     "f": null
+    }
+   ],
+   "align": null
+  }
+ ],
+ "tables": [
+  {
+   "i": 0,
+   "grid": [
+    2.236,
+    2.236,
+    2.236
+   ],
+   "n_rows": 2,
+   "rows": [
+    [
+     {
+      "text": "Knowledge (Cognitive)",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "Skill (Psychomotor)",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "Attitude (Affective)",
+      "shd": "1F4E79",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "Explain font stacks, web-safe fonts, and font-family fallbacks.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Configure font-family rules with generic fallbacks (sans-serif).",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Value typographic legibility across different operating systems.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     }
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "grid": [
+    2.236,
+    2.236,
+    2.236
+   ],
+   "n_rows": 6,
+   "rows": [
+    [
+     {
+      "text": "Generic family",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "General appearance",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "Common examples",
+      "shd": "1F4E79",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "serif",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Letters have small finishing strokes.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Times New Roman, Georgia",
+      "shd": "F2F6FA",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "sans-serif",
+      "shd": null,
+      "w": 2.236
+     },
+     {
+      "text": "Letters have clean, simple strokes.",
+      "shd": null,
+      "w": 2.236
+     },
+     {
+      "text": "Arial, Helvetica, Verdana",
+      "shd": null,
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "monospace",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Characters generally have equal-width spacing.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Courier New, Consolas",
+      "shd": "F2F6FA",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "cursive",
+      "shd": null,
+      "w": 2.236
+     },
+     {
+      "text": "Designed to resemble handwriting.",
+      "shd": null,
+      "w": 2.236
+     },
+     {
+      "text": "Comic Sans MS (availability varies)",
+      "shd": null,
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "fantasy",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Decorative display-style typefaces.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Specific fonts vary by system",
+      "shd": "F2F6FA",
+      "w": 2.236
+     }
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "grid": [
+    2.236,
+    2.236,
+    2.236
+   ],
+   "n_rows": 2,
+   "rows": [
+    [
+     {
+      "text": "Knowledge (Cognitive)",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "Skill (Psychomotor)",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "Attitude (Affective)",
+      "shd": "1F4E79",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "Differentiate fixed pixel units (px) from relative root units (rem).",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Set font size scalability using rem units for accessible text.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Demonstrate awareness of user text scaling accessibility.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     }
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "grid": [
+    2.236,
+    2.236,
+    2.236
+   ],
+   "n_rows": 5,
+   "rows": [
+    [
+     {
+      "text": "Feature",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "px",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "rem",
+      "shd": "1F4E79",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "Relationship",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Fixed CSS length value",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Relative to the root element font size",
+      "shd": "F2F6FA",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "Example",
+      "shd": null,
+      "w": 2.236
+     },
+     {
+      "text": "18px",
+      "shd": null,
+      "w": 2.236
+     },
+     {
+      "text": "1.125rem when root is 16px",
+      "shd": null,
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "Scaling",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Does not change proportionally with root font-size changes",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Scales when the root font size changes",
+      "shd": "F2F6FA",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "Common use",
+      "shd": null,
+      "w": 2.236
+     },
+     {
+      "text": "Precise small details such as borders",
+      "shd": null,
+      "w": 2.236
+     },
+     {
+      "text": "Text and layout dimensions that should scale",
+      "shd": null,
+      "w": 2.236
+     }
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "grid": [
+    2.236,
+    2.236,
+    2.236
+   ],
+   "n_rows": 2,
+   "rows": [
+    [
+     {
+      "text": "Knowledge (Cognitive)",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "Skill (Psychomotor)",
+      "shd": "1F4E79",
+      "w": 2.236
+     },
+     {
+      "text": "Attitude (Affective)",
+      "shd": "1F4E79",
+      "w": 2.236
+     }
+    ],
+    [
+     {
+      "text": "Identify text properties: text-align, line-height, and letter-spacing.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Adjust line spacing and alignment for optimal paragraph readability.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     },
+     {
+      "text": "Show an eye for clean spacing and typographic balance.",
+      "shd": "F2F6FA",
+      "w": 2.236
+     }
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "grid": [
+    3.354,
+    3.354
+   ],
+   "n_rows": 4,
+   "rows": [
+    [
+     {
+      "text": "Property",
+      "shd": "1F4E79",
+      "w": 3.354
+     },
+     {
+      "text": "Purpose",
+      "shd": "1F4E79",
+      "w": 3.354
+     }
+    ],
+    [
+     {
+      "text": "1. text-align",
+      "shd": "F2F6FA",
+      "w": 3.354
+     },
+     {
+      "text": "A. Controls the vertical distance between lines",
+      "shd": "F2F6FA",
+      "w": 3.354
+     }
+    ],
+    [
+     {
+      "text": "2. line-height",
+      "shd": null,
+      "w": 3.354
+     },
+     {
+      "text": "B. Adjusts spacing between characters",
+      "shd": null,
+      "w": 3.354
+     }
+    ],
+    [
+     {
+      "text": "3. letter-spacing",
+      "shd": "F2F6FA",
+      "w": 3.354
+     },
+     {
+      "text": "C. Controls horizontal text alignment",
+      "shd": "F2F6FA",
+      "w": 3.354
+     }
+    ]
+   ]
+  }
+ ],
+ "n_tables": 6,
+ "n_paras": 222
+}
